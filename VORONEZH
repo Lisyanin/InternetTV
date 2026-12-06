@@ -1,53 +1,62 @@
 #EXTM3U url-tvg="http://epg.one/epg2.xml.gz"
 
-#EXTINF:-1 tvg-id="pervy" tvg-logo="https://epg.iptvx.one/picons/pervy.png" group-title="РЕГИОНАЛЬНЫЕ", ПЕРВЫЙ КАНАЛ
+#EXTINF:-1 tvg-id="tv-guberniya" tvg-logo="https://epg.iptvx.one/picons/tv-guberniya.png" group-title="РЕГИОНАЛЬНЫЕ", TV ГУБЕРНИЯ
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_1TV.m3u8
-#EXTINF:-1 tvg-id="rossia1" tvg-logo="https://epg.iptvx.one/picons/rossia1.png" group-title="РЕГИОНАЛЬНЫЕ", РОССИЯ 1
+http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_TVGUBERNIYA.m3u8
+#EXTINF:-1 tvg-id="vtk-argus" tvg-logo="https://epg.iptvx.one/picons/vtk-argus.png" group-title="РЕГИОНАЛЬНЫЕ", ВТК АРГУС HD
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_ROSSIA1.m3u8
+http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_ARGUS.m3u8
+#EXTINF:-1 tvg-id="domashny" tvg-logo="https://epg.iptvx.one/picons/domashny.png" group-title="РЕГИОНАЛЬНЫЕ", ДОМАШНИЙ
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_DOMASHNIY.m3u8
+#EXTINF:-1 tvg-id="zvezda" tvg-logo="https://epg.iptvx.one/picons/zvezda.png" group-title="РЕГИОНАЛЬНЫЕ", ЗВЕЗДА
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_ZVEZDA.m3u8
+#EXTINF:-1 tvg-id="izvestia" tvg-logo="https://epg.iptvx.one/picons/izvestia.png" group-title="РЕГИОНАЛЬНЫЕ", ИЗВЕСТИЯ
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_IZVESTIYA.m3u8
+#EXTINF:-1 tvg-id="karusel" tvg-logo="https://epg.iptvx.one/picons/karusel.png" group-title="РЕГИОНАЛЬНЫЕ", КАРУСЕЛЬ
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_KARUSEL.m3u8
 #EXTINF:-1 tvg-id="match-tv" tvg-logo="https://epg.iptvx.one/picons/match-tv.png" group-title="РЕГИОНАЛЬНЫЕ", МАТЧ!
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_MATCHTV.m3u8
 #EXTINF:-1 tvg-id="ntv" tvg-logo="https://epg.iptvx.one/picons/ntv.png" group-title="РЕГИОНАЛЬНЫЕ", НТВ
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_NTV.m3u8
-#EXTINF:-1 tvg-id="5kanal-ru" tvg-logo="https://epg.iptvx.one/picons/5kanal-ru.png" group-title="РЕГИОНАЛЬНЫЕ", ПЯТЫЙ КАНАЛ
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_5TV.m3u8
-#EXTINF:-1 tvg-id="kultura" tvg-logo="https://epg.iptvx.one/picons/kultura.png" group-title="РЕГИОНАЛЬНЫЕ", РОССИЯ K
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_ROSSIAK.m3u8
-#EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="РЕГИОНАЛЬНЫЕ", РОССИЯ 24
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_ROSSIA24.m3u8
-#EXTINF:-1 tvg-id="karusel" tvg-logo="https://epg.iptvx.one/picons/karusel.png" group-title="РЕГИОНАЛЬНЫЕ", КАРУСЕЛЬ
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_KARUSEL.m3u8
 #EXTINF:-1 tvg-id="otr" tvg-logo="https://epg.iptvx.one/picons/otr.png" group-title="РЕГИОНАЛЬНЫЕ", ОТР
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_OTR.m3u8
-#EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://epg.iptvx.one/picons/tvcentr.png" group-title="РЕГИОНАЛЬНЫЕ", ТВЦ
+#EXTINF:-1 tvg-id="pervy" tvg-logo="https://epg.iptvx.one/picons/pervy.png" group-title="РЕГИОНАЛЬНЫЕ", ПЕРВЫЙ КАНАЛ
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_TVC.m3u8
-#EXTINF:-1 tvg-id="rentv" tvg-logo="https://epg.iptvx.one/picons/rentv.png" group-title="РЕГИОНАЛЬНЫЕ", РЕН ТВ
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_RENTV.m3u8
-#EXTINF:-1 tvg-id="sts" tvg-logo="https://epg.iptvx.one/picons/sts.png" group-title="РЕГИОНАЛЬНЫЕ", СТС
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_STS.m3u8
-#EXTINF:-1 tvg-id="domashny" tvg-logo="https://epg.iptvx.one/picons/domashny.png" group-title="РЕГИОНАЛЬНЫЕ", ДОМАШНИЙ
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_DOMASHNIY.m3u8
-#EXTINF:-1 tvg-id="tv3-ru" tvg-logo="https://epg.iptvx.one/picons/tv3-ru.png" group-title="РЕГИОНАЛЬНЫЕ", ТВ3
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_TV3.m3u8
+http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_1TV.m3u8
 #EXTINF:-1 tvg-id="piatnica" tvg-logo="https://epg.iptvx.one/picons/piatnica.png" group-title="РЕГИОНАЛЬНЫЕ", ПЯТНИЦА!
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_FRIDAY.m3u8
-#EXTINF:-1 tvg-id="zvezda" tvg-logo="https://epg.iptvx.one/picons/zvezda.png" group-title="РЕГИОНАЛЬНЫЕ", ЗВЕЗДА
+#EXTINF:-1 tvg-id="5kanal-ru" tvg-logo="https://epg.iptvx.one/picons/5kanal-ru.png" group-title="РЕГИОНАЛЬНЫЕ", ПЯТЫЙ КАНАЛ
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_ZVEZDA.m3u8
+http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_5TV.m3u8
+#EXTINF:-1 tvg-id="rentv" tvg-logo="https://epg.iptvx.one/picons/rentv.png" group-title="РЕГИОНАЛЬНЫЕ", РЕН ТВ
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_RENTV.m3u8
+#EXTINF:-1 tvg-id="rossia1" tvg-logo="https://epg.iptvx.one/picons/rossia1.png" group-title="РЕГИОНАЛЬНЫЕ", РОССИЯ 1
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_ROSSIA1.m3u8
+#EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="РЕГИОНАЛЬНЫЕ", РОССИЯ 24
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_ROSSIA24.m3u8
+#EXTINF:-1 tvg-id="kultura" tvg-logo="https://epg.iptvx.one/picons/kultura.png" group-title="РЕГИОНАЛЬНЫЕ", РОССИЯ K
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_ROSSIAK.m3u8
+#EXTINF:-1 tvg-id="sts" tvg-logo="https://epg.iptvx.one/picons/sts.png" group-title="РЕГИОНАЛЬНЫЕ", СТС
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_STS.m3u8
+#EXTINF:-1 tvg-id="tv3-ru" tvg-logo="https://epg.iptvx.one/picons/tv3-ru.png" group-title="РЕГИОНАЛЬНЫЕ", ТВ3
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_TV3.m3u8
+#EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://epg.iptvx.one/picons/tvcentr.png" group-title="РЕГИОНАЛЬНЫЕ", ТВЦ
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_TVC.m3u8
 #EXTINF:-1 tvg-id="tnt" tvg-logo="https://epg.iptvx.one/picons/tnt.png" group-title="РЕГИОНАЛЬНЫЕ", ТНТ
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_TNT.m3u8
@@ -57,12 +66,3 @@ http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_CHE.m3u8
 #EXTINF:-1 tvg-id="yu" tvg-logo="https://epg.iptvx.one/picons/yu.png" group-title="РЕГИОНАЛЬНЫЕ", Ю
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_U.m3u8
-#EXTINF:-1 tvg-id="tv-guberniya" tvg-logo="https://epg.iptvx.one/picons/tv-guberniya.png" group-title="РЕГИОНАЛЬНЫЕ", TV ГУБЕРНИЯ
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_TVGUBERNIYA.m3u8
-#EXTINF:-1 tvg-id="vtk-argus" tvg-logo="https://epg.iptvx.one/picons/vtk-argus.png" group-title="РЕГИОНАЛЬНЫЕ", ВТК АРГУС HD
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_ARGUS.m3u8
-#EXTINF:-1 tvg-id="izvestia" tvg-logo="https://epg.iptvx.one/picons/izvestia.png" group-title="РЕГИОНАЛЬНЫЕ", ИЗВЕСТИЯ
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://dmi3y-tv.online/hls/zabava/region/VRZH/CH_IZVESTIYA.m3u8
