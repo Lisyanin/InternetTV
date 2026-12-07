@@ -1,0 +1,92 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="https://static.goodgame.ru/files/avatars/av_1717648_LwR0.jpg",CRIMINALSTORIES
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/manifest/222271.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="https://static.goodgame.ru/files/avatars/av_1673722_5qSz.jpg",CYBERTV_1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/214454.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="https://static.goodgame.ru/files/avatars/av_1734319_9iKV.jpg",DISNEY XD [24/7]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/222530.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="",FAN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/157239.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="https://static.goodgame.ru/files/avatars/av_325095_xeNo.jpg",FIZCULTPRIVET
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/29969.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="",FOX KIDS REMASTERED
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/215291.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="https://static.goodgame.ru/files/avatars/av_1040337_hRk0.png",Grin43
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/219817.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="",IzumiHB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/221265.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="https://static.goodgame.ru/files/avatars/av_1722755_P9X3.jpg",JTX ONLINE [24/7]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/220683.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="",KINO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/219255.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="https://static.goodgame.ru/files/avatars/av_1721789_yx5V.jpg",KINOMIX
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/216612.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="https://static.goodgame.ru/files/avatars/av_1721789_yx5V.jpg",KINOMIX2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/220491.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="https://static.goodgame.ru/files/avatars/av_1676704_9wc1.jpg",MOVIETOPER [24/7]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/214749.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="https://static.goodgame.ru/files/avatars/av_avatar_hum.png",RUNEPI [24/7]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/210953.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="",SELECAO TV 2 [24/7]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/157269.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="",SELECAO TV [24/7]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/163253.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="",SOUTH PARK [24/7]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/222907.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="",THE SIMPSONS [24/7]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/189082.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="https://static.goodgame.ru/files/avatars/av_1661322_cUbg.jpg",TOCOXOJ361
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/218475.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="",TVSERIES
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/186021.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="https://static.goodgame.ru/files/avatars/av_1626031_rEU0.jpg",TYTYTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/206510.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="https://static.goodgame.ru/files/avatars/av_1643167_XApu.jpg",VHS КИНО
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/218531.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="https://static.goodgame.ru/files/avatars/av_1348257_U3En.jpg",VHS-90S
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/176975.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="",VIVA RUSSIA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/180805.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="https://static.goodgame.ru/files/avatars/av_avatar_terr.png",XAIDAN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/manifest/222886.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="https://static.goodgame.ru/files/avatars/av_1733741_lGnH.jpg",КИНОУЖАС HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/222400.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="https://static.goodgame.ru/files/avatars/av_38630_Ct70.png",КОЛОМБО
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/3592.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="https://static.goodgame.ru/files/avatars/av_1163204_Sqvi.jpg",ОАЗИС TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/153640.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="",РИК И МОРТИ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/219534.m3u8
+#EXTINF:-1 group-title="GOOD GAME" tvg-logo="",ШТАНЫ И СОЛЬ ДОБРА
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://hls.goodgame.ru/hls/219817.m3u8
