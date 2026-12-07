@@ -87,6 +87,3 @@ https://hls.goodgame.ru/hls/153640.m3u8
 #EXTINF:-1 group-title="GOOD GAME" tvg-logo="",РИК И МОРТИ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
 https://hls.goodgame.ru/hls/219534.m3u8
-#EXTINF:-1 group-title="GOOD GAME" tvg-logo="",ШТАНЫ И СОЛЬ ДОБРА
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
-https://hls.goodgame.ru/hls/219817.m3u8
