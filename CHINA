@@ -32,6 +32,8 @@ http://74.91.26.218:82/live/cctv15hd.m3u8
 http://74.91.26.218:82/live/cctv17hd.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nDWkCmL.png" group-title="НОВОСТИ",CGTN РУССКИЙ
 https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="TVBRICSChinese.cn" tvg-logo="https://i.imgur.com/896132Z.png" group-title="КИТАЙ",TV BRICS Chinese
+https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
 #EXTINF:-1 group-title="ТАЙВАНЬ 🇹🇼",GOOD TV CH1 綜合台
 https://live.streamingfast.net/osmflivech1.m3u8
 #EXTINF:-1 group-title="ТАЙВАНЬ 🇹🇼",GOOD TV CH10 烤箱讀書會 短版
@@ -110,8 +112,6 @@ https://live.streamingfast.net/osmflivech7.m3u8
 https://live.streamingfast.net/osmflivech8.m3u8
 #EXTINF:-1 group-title="ТАЙВАНЬ 🇹🇼",GOOD TV CH9 愛+好醫生 短版
 https://live.streamingfast.net/osmflivech9.m3u8
-#EXTINF:-1 tvg-id="TVBRICSChinese.cn" tvg-name="TV BRICS Chinese" tvg-logo="https://i.imgur.com/896132Z.png" tvg-chno="1" tvg-country="CN" group-title="China",TV BRICS Chinese
-https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
 #EXTINF:-1 group-title="ТАЙВАНЬ 🇹🇼",唯心電視
 http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 #EXTINF:-1 group-title="ТАЙВАНЬ 🇹🇼",大立電視
