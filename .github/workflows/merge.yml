@@ -163,7 +163,6 @@ jobs:
               return False
 
           grouped_entries = {}
-          group_order = []
           seen_urls = set()
           all_epg = []
           seen_epg = set()
@@ -180,7 +179,6 @@ jobs:
                       seen_urls.add(url)
                       if group not in grouped_entries:
                           grouped_entries[group] = []
-                          group_order.append(group)
                       grouped_entries[group].append((inf, tags, url))
 
           # 1. Локальные файлы в корне репозитория
@@ -217,16 +215,17 @@ jobs:
                       add_epg(epg_urls)
                       add_entries(parsed)
 
-          # 3. Сортировка каналов по алфавиту внутри каждой группы и запись combined.m3u
+          # 3. Алфавитная сортировка групп и каналов внутри каждой группы
+          sorted_groups = sorted(grouped_entries.keys(), key=lambda g: g.lower())
           total_streams = 0
+
           with open(OUTPUT_FILE, "w", encoding="utf-8") as out:
               if all_epg:
                   out.write(f'#EXTM3U url-tvg="{",".join(all_epg)}"\n\n')
               else:
                   out.write("#EXTM3U\n\n")
 
-              for group in group_order:
-                  # Сортируем по названию канала (без учёта регистра и лишних пробелов)
+              for group in sorted_groups:
                   sorted_list = sorted(
                       grouped_entries[group],
                       key=lambda item: extract_channel_title(item[0]).lower()
@@ -239,7 +238,7 @@ jobs:
                       out.write(f"{url}\n")
                       total_streams += 1
 
-          print(f"Done. Total unique streams: {total_streams}, Groups: {len(group_order)}, EPG sources: {len(all_epg)}")
+          print(f"Done. Total unique streams: {total_streams}, Groups: {len(sorted_groups)}, EPG sources: {len(all_epg)}")
           EOF
 
       - name: Commit and push combined playlist
