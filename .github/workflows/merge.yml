@@ -33,7 +33,7 @@ jobs:
           EXCLUDE_DIRS = {".github", ".git"}
           EXCLUDE_FILES = {"README.md", "sources.txt", "combined.m3u", "merge.py"}
 
-          # Словарь красивых названий для файлов и ссылок (можно дополнять)
+          # Словарь красивых названий для файлов и ссылок
           GROUP_NAMES = {
               "BELARUS": "БЕЛАРУСЬ",
               "CHINA": "КИТАЙ",
@@ -48,14 +48,18 @@ jobs:
               key = os.path.splitext(raw_name)[0].strip().upper()
               return GROUP_NAMES.get(key, key)
 
+          def extract_channel_title(extinf_line):
+              if not extinf_line or "," not in extinf_line:
+                  return ""
+              return extinf_line.split(",", 1)[1].strip()
+
           def set_group_title(extinf_line, group_name):
               if not extinf_line:
                   return f'#EXTINF:-1 group-title="{group_name}",Channel'
-              # Удаляем старый group-title, если он был
               cleaned = re.sub(r'\s*group-title="[^"]*"', '', extinf_line, flags=re.IGNORECASE)
               if "," in cleaned:
                   meta, title = cleaned.split(",", 1)
-                  return f'{meta} group-title="{group_name}",{title}'
+                  return f'{meta} group-title="{group_name}",{title.strip()}'
               return f'{cleaned} group-title="{group_name}",Channel'
 
           def is_html_error(lines):
@@ -95,7 +99,7 @@ jobs:
                   else:
                       if not current_inf:
                           current_inf = f'#EXTINF:-1 group-title="{forced_group}",Channel'
-                      entries.append((current_inf, list(extra_tags), line))
+                      entries.append((forced_group, current_inf, list(extra_tags), line))
                       current_inf = None
                       extra_tags = []
 
@@ -117,8 +121,8 @@ jobs:
 
               entries = []
               for idx in sorted(files.keys(), key=lambda x: int(x) if x.isdigit() else x):
-                  title = titles.get(idx, f"Track {idx}")
-                  entries.append((f'#EXTINF:-1 group-title="{forced_group}",{title}', [], files[idx]))
+                  title = titles.get(idx, f"Track {idx}").strip()
+                  entries.append((forced_group, f'#EXTINF:-1 group-title="{forced_group}",{title}', [], files[idx]))
               return entries
 
           def parse_content(lines, hint, forced_group):
@@ -158,7 +162,8 @@ jobs:
                           return True
               return False
 
-          all_entries = []
+          grouped_entries = {}
+          group_order = []
           seen_urls = set()
           all_epg = []
           seen_epg = set()
@@ -168,6 +173,15 @@ jobs:
                   if u not in seen_epg:
                       seen_epg.add(u)
                       all_epg.append(u)
+
+          def add_entries(parsed):
+              for group, inf, tags, url in parsed:
+                  if url not in seen_urls:
+                      seen_urls.add(url)
+                      if group not in grouped_entries:
+                          grouped_entries[group] = []
+                          group_order.append(group)
+                      grouped_entries[group].append((inf, tags, url))
 
           # 1. Локальные файлы в корне репозитория
           for entry in sorted(os.listdir(".")):
@@ -181,10 +195,7 @@ jobs:
                       forced_group = normalize_group(entry)
                       epg_urls, parsed = parse_content(lines, entry, forced_group)
                       add_epg(epg_urls)
-                      for inf, tags, url in parsed:
-                          if url not in seen_urls:
-                              seen_urls.add(url)
-                              all_entries.append((inf, tags, url))
+                      add_entries(parsed)
 
           # 2. Внешние плейлисты по ссылкам из sources.txt
           if os.path.isfile(SOURCES_FILE):
@@ -193,7 +204,6 @@ jobs:
                       line = raw_line.strip()
                       if not line or line.startswith("#"):
                           continue
-                      # Поддержка формата "ссылка | НАЗВАНИЕ_ГРУППЫ"
                       if "|" in line:
                           url, custom_group = [x.strip() for x in line.split("|", 1)]
                           forced_group = custom_group
@@ -205,26 +215,31 @@ jobs:
                       lines = fetch_url(url)
                       epg_urls, parsed = parse_content(lines, url, forced_group)
                       add_epg(epg_urls)
-                      for inf, tags, stream_url in parsed:
-                          if stream_url not in seen_urls:
-                              seen_urls.add(stream_url)
-                              all_entries.append((inf, tags, stream_url))
+                      add_entries(parsed)
 
-          # 3. Запись итогового combined.m3u
+          # 3. Сортировка каналов по алфавиту внутри каждой группы и запись combined.m3u
+          total_streams = 0
           with open(OUTPUT_FILE, "w", encoding="utf-8") as out:
               if all_epg:
                   out.write(f'#EXTM3U url-tvg="{",".join(all_epg)}"\n\n')
               else:
                   out.write("#EXTM3U\n\n")
 
-              for inf, tags, url in all_entries:
-                  if inf:
-                      out.write(f"{inf}\n")
-                  for tag in tags:
-                      out.write(f"{tag}\n")
-                  out.write(f"{url}\n")
+              for group in group_order:
+                  # Сортируем по названию канала (без учёта регистра и лишних пробелов)
+                  sorted_list = sorted(
+                      grouped_entries[group],
+                      key=lambda item: extract_channel_title(item[0]).lower()
+                  )
+                  for inf, tags, url in sorted_list:
+                      if inf:
+                          out.write(f"{inf}\n")
+                      for tag in tags:
+                          out.write(f"{tag}\n")
+                      out.write(f"{url}\n")
+                      total_streams += 1
 
-          print(f"Done. Total unique streams: {len(all_entries)}, EPG sources: {len(all_epg)}")
+          print(f"Done. Total unique streams: {total_streams}, Groups: {len(group_order)}, EPG sources: {len(all_epg)}")
           EOF
 
       - name: Commit and push combined playlist
