@@ -181,16 +181,16 @@ https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_IRK_AIST/variant.m3u
 #EXTINF:-1 tvg-id="" tvg-name="АМУРСКОЕ ОБЛАСТНОЕ ТЕЛЕВИДЕНИЕ" tvg-logo="" group-title="WINK",АМУРСКОЕ ОБЛАСТНОЕ ТЕЛЕВИДЕНИЕ
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://s84942.cdn.ngenix.net/hls/CH_R28_OTT_DV_BLAG_AOT/variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="АРИГУС 24" tvg-logo="" group-title="WINK",АРИГУС 24
+#EXTINF:-1 tvg-id="" tvg-name="АРИГУС 24" tvg-logo="" group-title="WINK",АРИГУС HD
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_ARIGUS/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="АРКТИК-ТВ" tvg-logo="" group-title="WINK",АРКТИК-ТВ
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R03_ARCTIC/variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="АРХЫЗ 24 HD" tvg-logo="" group-title="WINK",АРХЫЗ 24 HD
+#EXTINF:-1 tvg-id="" tvg-name="АРХЫЗ 24 HD" tvg-logo="" group-title="WINK",АРХЫЗ 24
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-sth-cherks-htlive.cdn.ngenix.net/hls/CH_R03_OTT_STH_CHERKS_ARKHIZ241/variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="АСТРАХАНЬ 24 HD" tvg-logo="" group-title="WINK",АСТРАХАНЬ 24 HD
+#EXTINF:-1 tvg-id="" tvg-name="АСТРАХАНЬ 24 HD" tvg-logo="" group-title="WINK",АСТРАХАНЬ 24
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-sth-astrh-htlive.cdn.ngenix.net/hls/CH_R01_ASTRAKHAN24/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="АТВ-МЕДИА" tvg-logo="" group-title="WINK",АТВ-МЕДИА
@@ -208,7 +208,7 @@ https://s45177.cdn.ngenix.net/hls/CH_R02_BASHKORTOSTAN24/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="БЕЛГОРОД 24" tvg-logo="" group-title="WINK",БЕЛГОРОД 24
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_BELG_BELGOROD24/variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="БРЯНСКАЯ ГУБЕРНИЯ HD" tvg-logo="" group-title="WINK",БРЯНСКАЯ ГУБЕРНИЯ HD
+#EXTINF:-1 tvg-id="" tvg-name="БРЯНСКАЯ ГУБЕРНИЯ HD" tvg-logo="" group-title="WINK",БРЯНСКАЯ ГУБЕРНИЯ
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-ct-bryansk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_BRYANSK_BRGRUBER/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="БСТ" tvg-logo="" group-title="WINK",БСТ
@@ -220,16 +220,16 @@ https://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_VLAD_VARIANT_V/varian
 #EXTINF:-1 tvg-id="" tvg-name="ВОЛГА" tvg-logo="" group-title="WINK",ВОЛГА
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R03_VOLGA/variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ВОЛГА24" tvg-logo="" group-title="WINK",ВОЛГА24
+#EXTINF:-1 tvg-id="" tvg-name="ВОЛГА24" tvg-logo="https://volga24.tv/_data/objects/0000/0001/favicon.svg" group-title="WINK",ВОЛГА 24
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R04_VREMYAN/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ВОЛГОГРАД 1" tvg-logo="" group-title="WINK",ВОЛГОГРАД 1
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R06_OTT_STH_VGRAD_VOLGOGRAD1/variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ВОЛГОГРАД 1 HD" tvg-logo="" group-title="WINK",ВОЛГОГРАД 1 HD
+#EXTINF:-1 tvg-id="" tvg-name="ВОЛГОГРАД 1 HD" tvg-logo="" group-title="WINK",ВОЛГОГРАД 1
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R06_OTT_STH_VGRAD_VOLGOGRAD1/variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ВОЛГОГРАД 24 HD" tvg-logo="" group-title="WINK",ВОЛГОГРАД 24 HD
+#EXTINF:-1 tvg-id="" tvg-name="ВОЛГОГРАД 24 HD" tvg-logo="" group-title="WINK",ВОЛГОГРАД 24
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_VGRAD_VOLGOGRAD24/variant.m3u8
 #EXTINF:-1 tvg-id="vostok-24" tvg-name="ВОСТОК 24" tvg-logo="http://fe-dv.svc.iptv.rt.ru/images/broadcastChannel1528520081978.jpg" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="WINK",ВОСТОК 24
@@ -238,7 +238,7 @@ https://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_VOSTOK24_OTT/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ВОСТОК 24" tvg-logo="" group-title="WINK",ВОСТОК 24
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_VOSTOK24_OTT/variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ВОТТВ HD" tvg-logo="" group-title="WINK",ВОТТВ HD
+#EXTINF:-1 tvg-id="" tvg-name="ВОТТВ HD" tvg-logo="https://static.wikia.nocookie.net/tvpedia/images/9/95/%D0%92%D0%9E%D0%A2_%D0%A2%D0%92_%28%D0%9B%D0%B8%D0%BF%D0%B5%D1%86%D0%BA%29.png/revision/latest/scale-to-width-down/300?cb=20171017134541&path-prefix=ru" group-title="WINK",ВОТ ТВ (Липецк)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_LIPETSK_VOTTV/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ВСЁ ТВ" tvg-logo="" group-title="WINK",ВСЁ ТВ
@@ -253,10 +253,10 @@ https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_YARL_GTREG/variant.m3
 #EXTINF:-1 tvg-id="gubernia" tvg-name="ГУБЕРНИЯ" tvg-logo="" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="WINK",ГУБЕРНИЯ
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://s97982.cdn.ngenix.net/hls/CH_R27_GUBERNYA/variant.m3u8
-#EXTINF:-1 tvg-id="gubernia-33" tvg-name="ГУБЕРНИЯ 33 HD" tvg-logo="" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="WINK",ГУБЕРНИЯ 33 HD
+#EXTINF:-1 tvg-id="gubernia-33" tvg-name="ГУБЕРНИЯ 33 HD" tvg-logo="" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="WINK",ГУБЕРНИЯ 33
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_VLAD_GUBERNIA33/variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ГУБЕРНИЯ 33 HD" tvg-logo="" group-title="WINK",ГУБЕРНИЯ 33 HD
+#EXTINF:-1 tvg-id="" tvg-name="ГУБЕРНИЯ 33 HD" tvg-logo="" group-title="WINK",ГУБЕРНИЯ 33
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_VLAD_GUBERNIA33/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ДЕВЯТКА ТВ" tvg-logo="" group-title="WINK",ДЕВЯТКА ТВ
