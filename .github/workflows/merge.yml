@@ -8,8 +8,8 @@ on:
       - 'combined.m3u'
       - 'README.md'
   schedule:
-    - cron: '0 */6 * * *' # Автообновление каждые 6 часов
-  workflow_dispatch: # Кнопка ручного запуска во вкладке Actions
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -19,15 +19,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
+        uses: actions/checkout@v6
 
       - name: Run merge script
-        run: python merge.py
+        run: python3 merge.py
 
       - name: Commit and push combined playlist
         run: |
