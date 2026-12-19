@@ -69,7 +69,7 @@ http://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R03_OTT_VLG_KZN_TMTV/variant.m3u8
 #EXTINF:-1 tvg-id="tmtv" tvg-name="TMTV" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",TMTV
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R03_TMTV/variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TV ГУБЕРНИЯ" tvg-logo="" group-title="WINK",TV ГУБЕРНИЯ
+#EXTINF:-1 tvg-id="" tvg-name="TV ГУБЕРНИЯ" tvg-logo="" group-title="WINK",TV ГУБЕРНИЯ (ВОРОНЕЖ)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_VRZH_TVGUBERNIYA/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="VETTA 24" tvg-logo="" group-title="WINK",VETTA 24
