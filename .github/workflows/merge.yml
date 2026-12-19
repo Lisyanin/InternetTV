@@ -19,10 +19,180 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v6
+        uses: actions/checkout@v4
 
-      - name: Run merge script
-        run: python3 merge.py
+      - name: Merge playlists
+        run: |
+          python3 - << 'EOF'
+          import os
+          import re
+          import urllib.request
+
+          SOURCES_FILE = "sources.txt"
+          OUTPUT_FILE = "combined.m3u"
+          EXCLUDE_DIRS = {".github", ".git"}
+          EXCLUDE_FILES = {"README.md", "sources.txt", "combined.m3u", "merge.py"}
+
+          def is_html_error(lines):
+              for line in lines[:10]:
+                  s = line.strip().lower()
+                  if s.startswith("<!doctype html") or s.startswith("<html"):
+                      return True
+              return False
+
+          def extract_epg_urls(lines):
+              epg_urls = []
+              for line in lines[:5]:
+                  s = line.strip()
+                  if s.startswith("#EXTM3U"):
+                      match = re.search(r'url-tvg="([^"]+)"', s, re.IGNORECASE)
+                      if match:
+                          for u in match.group(1).split(","):
+                              u = u.strip()
+                              if u and not u.endswith((".one", ".ru", ".com", ".net")):
+                                  epg_urls.append(u)
+              return epg_urls
+
+          def parse_m3u(lines, default_group=None):
+              entries = []
+              current_inf = None
+              extra_tags = []
+
+              for line in lines:
+                  line = line.strip()
+                  if not line or line.startswith("#EXTM3U"):
+                      continue
+                  if line.startswith("#EXTINF"):
+                      if default_group and "group-title=" not in line.lower():
+                          if "," in line:
+                              meta, title = line.split(",", 1)
+                              line = f'{meta} group-title="{default_group}",{title}'
+                      current_inf = line
+                      extra_tags = []
+                  elif line.startswith("#"):
+                      extra_tags.append(line)
+                  else:
+                      if not current_inf and default_group:
+                          current_inf = f'#EXTINF:-1 group-title="{default_group}",Channel'
+                      entries.append((current_inf, list(extra_tags), line))
+                      current_inf = None
+                      extra_tags = []
+
+              return entries
+
+          def parse_pls(lines, default_group=None):
+              titles = {}
+              files = {}
+              for line in lines:
+                  line = line.strip()
+                  if line.lower().startswith("file") and "=" in line:
+                      k, v = line.split("=", 1)
+                      idx = k[4:]
+                      files[idx] = v.strip()
+                  elif line.lower().startswith("title") and "=" in line:
+                      k, v = line.split("=", 1)
+                      idx = k[5:]
+                      titles[idx] = v.strip()
+
+              entries = []
+              group_attr = f' group-title="{default_group}"' if default_group else ""
+              for idx in sorted(files.keys(), key=lambda x: int(x) if x.isdigit() else x):
+                  title = titles.get(idx, f"Track {idx}")
+                  entries.append((f"#EXTINF:-1{group_attr},{title}", [], files[idx]))
+              return entries
+
+          def parse_content(lines, hint="", default_group=None):
+              if is_html_error(lines):
+                  print(f"Skipping invalid HTML response from: {hint}")
+                  return [], []
+
+              epg_urls = extract_epg_urls(lines)
+              is_pls = hint.lower().endswith(".pls") or any(
+                  l.strip().lower() == "[playlist]" for l in lines[:5]
+              )
+              if is_pls:
+                  return epg_urls, parse_pls(lines, default_group)
+              return epg_urls, parse_m3u(lines, default_group)
+
+          def fetch_url(url):
+              req = urllib.request.Request(
+                  url,
+                  headers={"User-Agent": "Mozilla/5.0 (InternetTV-Merger/1.0)"},
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=20) as resp:
+                      raw = resp.read().decode("utf-8", errors="ignore")
+                      return raw.splitlines()
+              except Exception as e:
+                  print(f"Error fetching {url}: {e}")
+                  return []
+
+          def is_playlist_file(filepath, lines):
+              ext = os.path.splitext(filepath)[1].lower()
+              if ext in {".m3u", ".m3u8", ".pls"}:
+                  return True
+              if ext == "":
+                  for line in lines[:10]:
+                      s = line.strip().lower()
+                      if s.startswith("#extm3u") or s.startswith("#extinf") or s == "[playlist]" or s.startswith("http"):
+                          return True
+              return False
+
+          all_entries = []
+          seen_urls = set()
+          all_epg = []
+          seen_epg = set()
+
+          def add_epg(urls):
+              for u in urls:
+                  if u not in seen_epg:
+                      seen_epg.add(u)
+                      all_epg.append(u)
+
+          for entry in sorted(os.listdir(".")):
+              if entry in EXCLUDE_FILES or entry in EXCLUDE_DIRS or entry.startswith("."):
+                  continue
+              if os.path.isfile(entry):
+                  with open(entry, "r", encoding="utf-8", errors="ignore") as f:
+                      lines = f.readlines()
+
+                  if is_playlist_file(entry, lines):
+                      group_name = os.path.splitext(entry)[0]
+                      epg_urls, parsed = parse_content(lines, entry, default_group=group_name)
+                      add_epg(epg_urls)
+                      for inf, tags, url in parsed:
+                          if url not in seen_urls:
+                              seen_urls.add(url)
+                              all_entries.append((inf, tags, url))
+
+          if os.path.isfile(SOURCES_FILE):
+              with open(SOURCES_FILE, "r", encoding="utf-8", errors="ignore") as f:
+                  urls = [line.strip() for line in f if line.strip() and not line.strip().startswith("#")]
+
+              for url in urls:
+                  lines = fetch_url(url)
+                  epg_urls, parsed = parse_content(lines, url)
+                  add_epg(epg_urls)
+                  for inf, tags, stream_url in parsed:
+                      if stream_url not in seen_urls:
+                          seen_urls.add(stream_url)
+                          all_entries.append((inf, tags, stream_url))
+
+          with open(OUTPUT_FILE, "w", encoding="utf-8") as out:
+              if all_epg:
+                  out.write(f'#EXTM3U url-tvg="{",".join(all_epg)}"\n\n')
+              else:
+                  out.write("#EXTM3U\n\n")
+
+              for inf, tags, url in all_entries:
+                  if inf:
+                      out.write(f"{inf}\n")
+                  for tag in tags:
+                      out.write(f"{tag}\n")
+                  out.write(f"{url}\n")
+
+          print(f"Done. Total unique streams: {len(all_entries)}, EPG sources: {len(all_epg)}")
+          EOF
 
       - name: Commit and push combined playlist
         run: |
