@@ -72,10 +72,10 @@ https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R03_TMTV/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TV ГУБЕРНИЯ" tvg-logo="" group-title="WINK",TV ГУБЕРНИЯ (ВОРОНЕЖ)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_VRZH_TVGUBERNIYA/variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="VETTA 24" tvg-logo="" group-title="WINK",VETTA 24
+#EXTINF:-1 tvg-id="" tvg-name="VETTA 24" tvg-logo="" group-title="WINK",VETTA 24 (ПЕРМЬ)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R01_OTT_VETTA24_PERM/variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="VETTA 24 ПЕРМЬ" tvg-logo="" group-title="WINK",VETTA 24 ПЕРМЬ
+#EXTINF:-1 tvg-id="" tvg-name="VETTA 24 ПЕРМЬ" tvg-logo="" group-title="WINK",VETTA 24 (ПЕРМЬ)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R01_OTT_VETTA24_PERM/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="АИСТ" tvg-logo="" group-title="WINK",АИСТ
