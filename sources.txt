@@ -1,7 +1,2 @@
-https://raw.githubusercontent.com/Lisyanin/InternetTV/refs/heads/TV-2026/BELARUS
-https://raw.githubusercontent.com/Lisyanin/InternetTV/refs/heads/TV-2026/CHINA
-https://raw.githubusercontent.com/Lisyanin/InternetTV/refs/heads/TV-2026/GOOD%20GAME
-https://raw.githubusercontent.com/Lisyanin/InternetTV/refs/heads/TV-2026/RELAX
-https://raw.githubusercontent.com/Lisyanin/InternetTV/refs/heads/TV-2026/VORONEZH
-https://raw.githubusercontent.com/Lisyanin/InternetTV/refs/heads/TV-2026/WINK
+# Внешние плейлисты (локальные файлы BELARUS, CHINA, GOOD GAME, RELAX, VORONEZH, WINK подхватываются скриптом автоматически)
 https://raw.githubusercontent.com/Romaxa55/world_ip_tv/refs/heads/master/output/ru.m3u
