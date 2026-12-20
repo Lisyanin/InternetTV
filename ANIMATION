@@ -1,1 +1,4 @@
+#EXTM3U url-tvg="https://iptvx.one,http://epg.one,http://it999.ru,https://github.com"
 
+#EXTINF:-1 tvg-id="FreeStuff.us" tvg-name="Free Stuff" tvg-logo="" group-title="АНИМАЦИЯ" tvg-language="eng" tvg-quality="576p",FREE STUFF
+https://31u.duckdns.org/hls/stream.m3u8
