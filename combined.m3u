@@ -1164,6 +1164,9 @@ http://158.172.217.18:8000/play/a03a/index.m3u8
 http://45.167.1.138:8000/play/a00w
 #EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us" tvg-name="Cartoonito Latin America" tvg-logo="" tvg-language="spa" tvg-quality="1080p" group-title="АНИМАЦИЯ",CARTOON NETWORK LATIN AMERICA
 http://200.50.155.180:8010/play/cartoonito/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CARTOON NETWORK LATIN AMERICA SOUTH PACIFIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="АНИМАЦИЯ",CARTOON NETWORK LATIN AMERICA SOUTH PACIFIC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cartoon Network USA" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s12131_h15_aa.png" group-title="АНИМАЦИЯ",CARTOON NETWORK USA
 https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/playlist.m3u8
 #EXTINF:-1 tvg-id="Cartoonito.uk" tvg-name="Cartoonito" tvg-logo="" tvg-language="eng" tvg-quality="576p" group-title="АНИМАЦИЯ",CARTOONITO
@@ -1223,8 +1226,6 @@ https://cc-le0kohm4qt3mk.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Lego Channel" tvg-logo="https://i.imgur.com/xePwW13.png" group-title="АНИМАЦИЯ",LEGO CHANNEL
 https://dltiqboxjw21d.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evri8jwgwmxus/index.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D&ads.ssai_vendor=SSSLIVE&ads.service_id=GBBC4300005AL
-#EXTINF:-1 group-title="АНИМАЦИЯ",like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" tvg-id="" tvg-name="CARTOON NETWORK LATIN AMERICA SOUTH PACIFIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",CARTOON NETWORK LATIN AMERICA SOUTH PACIFIC
-https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="LooLoo Kids TV" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="АНИМАЦИЯ",LOOLOO KIDS TV
 https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkdefast-rakutende/playlist.m3u8
 #EXTINF:-1 tvg-id="MeTVToons.us" tvg-name="MeTV Toons" tvg-logo="" tvg-language="eng" tvg-quality="576i" group-title="АНИМАЦИЯ",METV TOONS
