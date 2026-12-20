@@ -1,7 +1,5 @@
 #EXTM3U url-tvg="https://iptvx.one/EPG.gz,http://epg.one/epg.xml.gz,http://epg.one/epg2.xml.gz,http://epg.it999.ru/epg.xml.gz,http://epg.cdntv.online/full.xml.gz,https://raw.githubusercontent.com/Lorax121/epg_v2/main/data/epg.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/us.xml.gz,https://containercinema.b-cdn.net/ant-8e114372e7/public/antenna-kino.xml.gz"
 
-#EXTINF:-1 tvg-id="FreeStuff.us" tvg-name="Free Stuff" tvg-logo="" tvg-language="eng" tvg-quality="576p" group-title="ANIMATION",FREE STUFF
-https://31u.duckdns.org/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://static.goodgame.ru/files/avatars/av_1717648_LwR0.jpg" group-title="GOOD GAME",CRIMINALSTORIES
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
 https://hls.goodgame.ru/manifest/222271.m3u8
@@ -1134,6 +1132,8 @@ https://s34351.cdn.ngenix.net/hls/CH_R14_OTT_DV_YKT_YKT/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ЯМАЛ" tvg-logo="" group-title="WINK",ЯМАЛ
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_YAMREG_URAL_YNF/variant.m3u8
+#EXTINF:-1 tvg-id="FreeStuff.us" tvg-name="Free Stuff" tvg-logo="" tvg-language="eng" tvg-quality="576p" group-title="АНИМАЦИЯ",FREE STUFF
+https://31u.duckdns.org/hls/stream.m3u8
 #EXTINF:-1 tvg-name="БЕЛАРУСЬ-4 GOMEL" tvg-logo="https://i.imgur.com/XNkQrMr.png" group-title="БЕЛАРУСЬ",БЕЛАРУСЬ 4 (ГОМЕЛЬ)
 https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="VITEBSK" tvg-logo="https://i.imgur.com/qr26qQn.png" group-title="БЕЛАРУСЬ",ВИТЕБСК
