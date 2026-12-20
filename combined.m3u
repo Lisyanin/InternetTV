@@ -1,5 +1,7 @@
 #EXTM3U url-tvg="https://iptvx.one/EPG.gz,http://epg.one/epg.xml.gz,http://epg.one/epg2.xml.gz,http://epg.it999.ru/epg.xml.gz,http://epg.cdntv.online/full.xml.gz,https://raw.githubusercontent.com/Lorax121/epg_v2/main/data/epg.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/us.xml.gz,https://containercinema.b-cdn.net/ant-8e114372e7/public/antenna-kino.xml.gz"
 
+#EXTINF:-1 tvg-id="FreeStuff.us" tvg-name="Free Stuff" tvg-logo="" tvg-language="eng" tvg-quality="576p" group-title="ANIMATION",FREE STUFF
+https://31u.duckdns.org/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://static.goodgame.ru/files/avatars/av_1717648_LwR0.jpg" group-title="GOOD GAME",CRIMINALSTORIES
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
 https://hls.goodgame.ru/manifest/222271.m3u8
