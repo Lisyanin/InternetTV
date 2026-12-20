@@ -35,6 +35,7 @@ jobs:
 
           # Словарь красивых названий для файлов и ссылок
           GROUP_NAMES = {
+              "ANIMATION": "АНИМАЦИЯ",
               "BELARUS": "БЕЛАРУСЬ",
               "CHINA": "КИТАЙ",
               "GOOD GAME": "GOOD GAME",
@@ -43,6 +44,7 @@ jobs:
               "WINK": "WINK",
               "RU": "РОССИЯ",
           }
+
 
           def normalize_group(raw_name):
               key = os.path.splitext(raw_name)[0].strip().upper()
