@@ -1,1 +1,323 @@
+#EXTM3U url-tvg="https://iptvx.one,http://epg.one,https://github.com"
 
+#EXTINF:-1 tvg-id="2x2.ru" tvg-name="2X2" tvg-logo="" group-title="РОССИЯ",2X2
+https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
+#EXTINF:-1 tvg-id="2x2.ru" tvg-name="2X2" tvg-logo="" group-title="РОССИЯ",2X2
+http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
+#EXTINF:-1 tvg-id="2x2.ru" tvg-name="2X2" tvg-logo="" group-title="РОССИЯ",2X2
+http://185.23.80.23:8080/2x2/index.m3u8
+#EXTINF:-1 tvg-id="Channel8.ru" tvg-name="8 канал" tvg-logo="" group-title="РОССИЯ",8 КАНАЛ
+https://v4.proofix.ru/8tv-russia/index.m3u8
+#EXTINF:-1 tvg-id="Channel8.ru" tvg-name="8 канал" tvg-logo="" group-title="РОССИЯ",8 КАНАЛ (КРАСНОЯРСК)
+http://tshift-1.telecoma.tv/8channel/index.m3u8
+#EXTINF:-1 tvg-id="Channel8Krasnoyarsk.ru" tvg-name="8 канал KRASNOYARSK HD" tvg-logo="" group-title="РОССИЯ",8 КАНАЛ (КРАСНОЯРСК)
+#EXTVLCOPT:http-referrer=https://tshift-1.telecoma.tv/8channel/tracks-v1a1/mono.ts.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36 Edg/150.0.0.0
+https://tshift-1.telecoma.tv/8channel/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="Channel8Novosibirsk.ru" tvg-name="8 канал NOVOSIBIRSK" tvg-logo="" group-title="РОССИЯ",8 КАНАЛ (НОВОСИБИРСК)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36 Edg/150.0.0.0
+https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="360.ru" tvg-name="360°" tvg-logo="" group-title="РОССИЯ",360 RU
+https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
+#EXTINF:-1 tvg-id="KulinarTV.ru" tvg-name="KULINAR TV" tvg-logo="" group-title="РОССИЯ",KULINAR TV
+https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
+#EXTINF:-1 tvg-id="Nano.ru" tvg-name="NANO HD" tvg-logo="" group-title="РОССИЯ",NANO
+http://185.23.80.23:8080/NANO_HD/index.m3u8
+#EXTINF:-1 tvg-id="Nano.ru" tvg-name="НАНО ТВ HD" tvg-logo="" group-title="РОССИЯ",NANO
+http://s1.tv-nano.com/Nano_rec/index.m3u8
+#EXTINF:-1 tvg-id="red.ru" tvg-name=".RED HD" tvg-logo="" group-title="РОССИЯ",.RED HD
+http://178.134.1.158:8081/red/index.m3u8
+#EXTINF:-1 tvg-id="RTGint.ru" tvg-name="RTG INT." tvg-logo="" group-title="РОССИЯ",RTG INT.
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+http://213.91.179.28:8000/play/a0bw
+#EXTINF:-1 tvg-id="TV1000RussianKinoGlobal.ru" tvg-name="TV1000 RUSSIAN KINO GLOBAL" tvg-logo="" group-title="РОССИЯ",TV1000 | РУССКОЕ КИНО
+http://213.91.179.28:8000/play/a0bx
+#EXTINF:-1 tvg-id="TVBRICSRussian.ru" tvg-name="TV BRICS RUSSIAN" tvg-logo="" group-title="РОССИЯ",TV BRICS
+http://185.23.80.23:8080/TVBRICS/index.m3u8
+#EXTINF:-1 tvg-id="TVPRO.ru" tvg-name="TV PRO" tvg-logo="" group-title="РОССИЯ",TV PRO (САНКТ-ПЕТЕРБУРГ)
+http://rtmp.tvpro-online.ru/hls/ch1.m3u8
+#EXTINF:-1 tvg-id="UniverTV.ru" tvg-name="UNIVER TV" tvg-logo="" group-title="РОССИЯ",UNIVER TV
+https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="UniverTV.ru" tvg-name="UNIVER TV" tvg-logo="" group-title="РОССИЯ",UNIVER TV
+https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Vetta24.ru" tvg-name="ВЕТТА 24 (ПЕРМЬ)" tvg-logo="" group-title="РОССИЯ",VETTA 24 (ПЕРМЬ)
+http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
+#EXTINF:-1 tvg-id="AISTTV.ru" tvg-name="AIST TV" tvg-logo="" group-title="РОССИЯ",АИСТ ТВ (ИРКУТСК)
+http://194.143.148.28:8080/Aist/index.m3u8
+#EXTINF:-1 tvg-id="AISTTV.ru" tvg-name="АИСТ ТВ" tvg-logo="" group-title="РОССИЯ",АИСТ ТВ (ИРКУТСК)
+http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="Aris24.ru" tvg-name="АРИС 24" tvg-logo="" group-title="РОССИЯ",АРИС 24
+http://serv25.vintera.tv:8081/test/aris/playlist.m3u8
+#EXTINF:-1 tvg-id="ART.ru" tvg-name="ART" tvg-logo="" group-title="РОССИЯ",АРТ
+http://89.104.114.24:8080/art/index.m3u8
+#EXTINF:-1 tvg-id="ART.ru" tvg-name="ART" tvg-logo="" group-title="РОССИЯ",АРТ
+http://185.23.80.23:8080/ART/index.m3u8
+#EXTINF:-1 tvg-id="Astrahan24.ru" tvg-name="АСТРАХАНЬ 24" tvg-logo="" group-title="РОССИЯ",АСТРАХАНЬ 24
+https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
+#EXTINF:-1 tvg-id="AstrahanRuTV.ru" tvg-name="АСТРАХАНЬ.RU TV" tvg-logo="" group-title="РОССИЯ",АСТРАХАНЬ.RU LIVE
+https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
+#EXTINF:-1 tvg-id="AstrahanRuSport.ru" tvg-name="АСТРАХАНЬ.RU SPORT" tvg-logo="" group-title="РОССИЯ",АСТРАХАНЬ.RU SPORT
+https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
+#EXTINF:-1 tvg-id="Afontovo.ru" tvg-name="AFONTOVO" tvg-logo="" group-title="РОССИЯ",АФОНТОВО
+https://stream.afontovo.ru/hd.m3u8
+#EXTINF:-1 tvg-id="Belgorod24.ru" tvg-name="БЕЛГОРОД 24" tvg-logo="" group-title="РОССИЯ",БЕЛГОРОД 24
+https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
+#EXTINF:-1 tvg-id="BigAsia.ru" tvg-name="БОЛЬШАЯ АЗИЯ" tvg-logo="" group-title="РОССИЯ",БОЛЬШАЯ АЗИЯ
+http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="BST.ru" tvg-name="БСТ 24 (БРАТСК)" tvg-logo="" group-title="РОССИЯ",БСТ 24 (БРАТСК)
+http://bst.bratsk.ru/hls/bst2/index.m3u8
+#EXTINF:-1 tvg-id="Vkus.ru" tvg-name="VKUS" tvg-logo="" group-title="РОССИЯ",ВКУС
+http://178.134.1.158:8081/vkus/index.m3u8
+#EXTINF:-1 tvg-id="VmesteRF.ru" tvg-name="VMESTE-RF" tvg-logo="" group-title="РОССИЯ",ВМЕСТЕ РФ
+https://streaming.thestream.cyou/live/7006.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="RUSSIA-24" tvg-logo="" group-title="РОССИЯ",ВРЕМЯ
+https://stream.smotrim.ru/hls2/russia24nl_smotrim/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Groznyj.ru" tvg-name="GROZNYJ" tvg-logo="" group-title="РОССИЯ",ГРОЗНЫЙ
+https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8
+#EXTINF:-1 tvg-id="Channel10.ru" tvg-name="CHANNEL 10" tvg-logo="" group-title="РОССИЯ",ДЕСЯТКА
+https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
+#EXTINF:-1 tvg-id="BabyTime.ru" tvg-name="BABY TIME" tvg-logo="" group-title="РОССИЯ",ДЕТСКИЕ | BABY TIME
+https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="SmileTV.ru" tvg-name="SMILE TV" tvg-logo="" group-title="РОССИЯ",ДЕТСКИЕ | СМАЙЛ ТВ
+https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
+#EXTINF:-1 tvg-id="Solnce.ru" tvg-name="SOLNCE" tvg-logo="" group-title="РОССИЯ",ДЕТСКИЕ | СОЛНЦЕ
+http://217.114.191.150/Solnce/index.m3u8
+#EXTINF:-1 tvg-id="Solnce.ru" tvg-name="SOLNCE" tvg-logo="" group-title="РОССИЯ",ДЕТСКИЕ | СОЛНЦЕ
+https://tv.mediacdn.ru/live/solntse/playlist.m3u8
+#EXTINF:-1 tvg-id="Solnce.ru" tvg-name="СОЛНЦЕ" tvg-logo="" group-title="РОССИЯ",ДЕТСКИЕ | СОЛНЦЕ
+http://tv.mediacdn.ru/live/solntse/playlist.m3u8
+#EXTINF:-1 tvg-id="SuperGeroi.ru" tvg-name="SUPERGEROI" tvg-logo="" group-title="РОССИЯ",ДЕТСКИЕ | СУПЕР ГЕРОИ
+http://109.94.1.3:8080/132/index.m3u8
+#EXTINF:-1 tvg-id="Tooku.ru" tvg-name="TOOKU" tvg-logo="" group-title="РОССИЯ",ДЕТСКИЕ | ТООКУ
+http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
+#EXTINF:-1 tvg-id="Doctor.ru" tvg-name="DOCTOR" tvg-logo="" group-title="РОССИЯ",ДОКТОР
+http://178.134.1.158:8081/doktor/index.m3u8
+#EXTINF:-1 tvg-id="Dorama.ru" tvg-name="DORAMA" tvg-logo="" group-title="РОССИЯ",ДОРАМА
+https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="DumaTV.ru" tvg-name="DUMA TV" tvg-logo="" group-title="РОССИЯ",ДУМА ТВ
+http://185.23.80.23:8080/DumaTV/index.m3u8
+#EXTINF:-1 tvg-id="Eurasia.ru" tvg-name="ЕВРАЗИЯ (ОРСК)" tvg-logo="" group-title="РОССИЯ",ЕВРАЗИЯ (ОРСК)
+https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
+#EXTINF:-1 tvg-id="Enisey.ru" tvg-name="ЕНИСЕЙ" tvg-logo="" group-title="РОССИЯ",ЕНИСЕЙ
+https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="ZagorodnayaZhizn.ru" tvg-name="ZAGORODNAYA ZHIZN" tvg-logo="" group-title="РОССИЯ",ЗАГОРОДНАЯ ЖИХНЬ
+http://185.57.68.33/40/index.m3u8
+#EXTINF:-1 tvg-id="Izvestia.ru" tvg-name="ИЗВЕСТИЯ" tvg-logo="" group-title="РОССИЯ",ИЗВЕСТИЯ
+http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
+#EXTINF:-1 tvg-id="IndiyskoyeKino.ru" tvg-name="индийское кино" tvg-logo="" group-title="РОССИЯ",ИНДИЙСКОЕ КИНО
+http://188.113.190.12/329/index.m3u8
+#EXTINF:-1 tvg-id="Istoki.ru" tvg-name="ISTOKI" tvg-logo="" group-title="РОССИЯ",ИСТОКИ (ОРЁЛ)
+https://istoki.tv/live/stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="KVNTV.ru" tvg-name="KVN TV" tvg-logo="" group-title="РОССИЯ",КВН
+https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="Kinomix.ru" tvg-name="KINOMIX" tvg-logo="" group-title="РОССИЯ",КИНОМИКС
+http://93.170.254.17/Kinomiks/index.m3u8
+#EXTINF:-1 tvg-id="Kinoseriya.ru" tvg-name="KINOSERIYA" tvg-logo="" group-title="РОССИЯ",КИНОСЕРИЯ
+https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="KinoTV.ru" tvg-name="КИНОТВ" tvg-logo="" group-title="РОССИЯ",КИНОТВ
+https://vod.tuva.ru/kinotv/index.m3u8
+#EXTINF:-1 tvg-id="KongressTV.ru" tvg-name="KONGRESS TV" tvg-logo="" group-title="РОССИЯ",КОНГРЕСС ТВ
+https://stitch.teletarget.ru/api/v1/hls/504/158/index.m3u8
+#EXTINF:-1 tvg-id="RedLine.ru" tvg-name="КРАСНАЯ ЛИНИЯ" tvg-logo="" group-title="РОССИЯ",КРАСНАЯ ЛИНИЯ
+http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
+#EXTINF:-1 tvg-id="Crimea24.ru" tvg-name="КРЫМ 24" tvg-logo="" group-title="РОССИЯ",КРЫМ 24
+https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
+#EXTINF:-1 tvg-id="Maidan.ru" tvg-name="MAIDAN" tvg-logo="" group-title="РОССИЯ",МАЙДАН
+https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Millet.ru" tvg-name="МИЛЛЕТ" tvg-logo="" group-title="РОССИЯ",МИЛЛЕТ (СИМФЕРОПОЛЬ)
+https://live1.1tvcrimea.ru/milletlive.m3u8
+#EXTINF:-1 tvg-id="москва24.ru" tvg-name="москва 24" tvg-logo="" group-title="РОССИЯ",МОСКВА 24
+https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
+#EXTINF:-1 tvg-id="москва24.ru" tvg-name="москва 24" tvg-logo="" group-title="РОССИЯ",МОСКВА 24
+https://stream.smotrim.ru/hls2/givc9/playlist_4.m3u8
+#EXTINF:-1 tvg-id="москва24.ru" tvg-name="москва 24" tvg-logo="" group-title="РОССИЯ",МОСКВА 24
+https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8
+#EXTINF:-1 tvg-id="москваDoveriye.ru" tvg-name="москва. DOVERIYE" tvg-logo="" group-title="РОССИЯ",МОСКВА. ДОВЕРИЕ
+https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
+#EXTINF:-1 tvg-id="MTVVolgograd.ru" tvg-name="МТВ (ВОЛГОГРАД)" tvg-logo="" group-title="РОССИЯ",МТВ (ВОЛГОГРАД)
+http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="BRIDGE.ru" tvg-name="BRIDGE" tvg-logo="" group-title="РОССИЯ",МУЗЫКАЛЬНЫЕ | BRIDGE
+http://194.143.148.28:8080/RT_DOC/index.m3u8
+#EXTINF:-1 tvg-id="BRIDGEHits.ru" tvg-name="BRIDGE HITS" tvg-logo="" group-title="РОССИЯ",МУЗЫКАЛЬНЫЕ | BRIDGE HITS
+http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
+#EXTINF:-1 tvg-id="BRIDGERock.ru" tvg-name="BRIDGE ROCK" tvg-logo="" group-title="РОССИЯ",МУЗЫКАЛЬНЫЕ | BRIDGE ROCK
+http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
+#EXTINF:-1 tvg-id="DanceHits80.ru" tvg-name="DANCEHITS80" tvg-logo="" group-title="РОССИЯ",МУЗЫКАЛЬНЫЕ | DANCEHITS80
+http://dancehits80.denvs.ru:8080/index.m3u8
+#EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" tvg-logo="" group-title="РОССИЯ",МУЗЫКАЛЬНЫЕ | RU.TV
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
+#EXTINF:-1 tvg-id="ShansonTV.ru" tvg-name="SHANSON TV" tvg-logo="" group-title="РОССИЯ",МУЗЫКАЛЬНЫЕ | ШАНСОН ТВ
+http://catchup.videoline.ru/shanson/index.m3u8
+#EXTINF:-1 tvg-id="ShansonTV.ru" tvg-name="ШАНСОН ТВ (512P)" tvg-logo="" group-title="РОССИЯ",МУЗЫКАЛЬНЫЕ | ШАНСОН ТВ (512P)
+http://hls.shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="Nauka.ru" tvg-name="НАУКА" tvg-logo="" group-title="РОССИЯ",НАУКА
+https://vod.tuva.ru/nauka2/index.m3u8
+#EXTINF:-1 tvg-id="NVKSakha.ru" tvg-name="НВК САХА" tvg-logo="" group-title="РОССИЯ",НВК «САХА»
+https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
+#EXTINF:-1 tvg-id="NizhniyNovgorod24.ru" tvg-name="НИЖНИЙ НОВГОРОД 24" tvg-logo="" group-title="РОССИЯ",НИЖНИЙ НОВГОРОД 24
+https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
+#EXTINF:-1 tvg-id="NikaTV.ru" tvg-name="НИКА ТВ" tvg-logo="" group-title="РОССИЯ",НИКА ТВ
+https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="NST.ru" tvg-name="NST" tvg-logo="" group-title="РОССИЯ",НСТ
+https://vod.tuva.ru/nst/index.m3u8
+#EXTINF:-1 tvg-id="UnknownRussia.ru" tvg-name="UNKNOWN RUSSIA HD" tvg-logo="" group-title="РОССИЯ",НТВ|НТВ НЕИЗВЕСТНАЯ РОССИЯ
+http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
+#EXTINF:-1 tvg-id="NTVHit.ru" tvg-name="NTV-HIT" tvg-logo="" group-title="РОССИЯ",НТВ|НТВ ХИТ
+http://178.134.1.158:8081/ntvhit/index.m3u8
+#EXTINF:-1 tvg-id="NTM.ru" tvg-name="НТМ (НАРОДНОЕ ТЕЛЕВИДЕНИЕ МОРДОВИИ)" tvg-logo="" group-title="РОССИЯ",НТМ (НАРОДНОЕ ТЕЛЕВИДЕНИЕ МОРДОВИИ)
+https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="NTS.ru" tvg-name="НТС (СЕВАСТОПОЛЬ)" tvg-logo="" group-title="РОССИЯ",НТС (СЕВАСТОПОЛЬ)
+https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Prosveshchenie.ru" tvg-name="PROSVESHCHENIE" tvg-logo="" group-title="РОССИЯ",ОБРАЗОВАТЕЛЬНЫЕ|ПРОСВЕЩЕНИЕ
+http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
+#EXTINF:-1 tvg-id="OSN.ru" tvg-name="ОСН" tvg-logo="" group-title="РОССИЯ",ОСН
+http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
+#EXTINF:-1 tvg-id="PerviyKrymskiy.ru" tvg-name="ПЕРВЫЙ КРЫМСКИЙ" tvg-logo="" group-title="РОССИЯ",ПЕРВЫЙ КРЫМСКИЙ
+https://live1.1tvcrimea.ru/1tvcrimea.m3u8
+#EXTINF:-1 tvg-id="Prima.ru" tvg-name="ПРИМА" tvg-logo="" group-title="РОССИЯ",ПРИМА
+https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
+#EXTINF:-1 tvg-id="ProBusiness.ru" tvg-name="PRO BUSINESS" tvg-logo="" group-title="РОССИЯ",ПРО БИЗНЕС
+https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="продвижение.ru" tvg-name="продвижение" tvg-logo="" group-title="РОССИЯ",ПРОДВИЖЕНИЕ
+https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
+#EXTINF:-1 tvg-id="HorosheeKino.ru" tvg-name="HOROSHEE KINO" tvg-logo="" group-title="РОССИЯ",РАДИО | РАДИО SPUTNIK
+https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
+#EXTINF:-1 tvg-id="VestiFM.ru" tvg-name="VESTI FM" tvg-logo="" group-title="РОССИЯ",РАДИО|ВЕСТИ FM
+https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
+#EXTINF:-1 tvg-id="Radio1.ru" tvg-name="RADIO 1" tvg-logo="" group-title="РОССИЯ",РАДИО|ПЕРВОЕ ПОДМОСКОВНОЕ РАДИО
+https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
+#EXTINF:-1 tvg-id="RadioRossii.ru" tvg-name="RADIO ROSSII" tvg-logo="" group-title="РОССИЯ",РАДИО|РАДИО РОССИИ
+https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8
+#EXTINF:-1 tvg-id="RBKTV.ru" tvg-name="РБК-ТВ" tvg-logo="" group-title="РОССИЯ",РБК
+http://online-video.rbc.ru/online2/rbctv.m3u8
+#EXTINF:-1 tvg-id="RBKTV.ru" tvg-name="РБК (СПБ)" tvg-logo="" group-title="РОССИЯ",РБК (САНКТ-ПЕТЕРБУРГ)
+https://online-video.rbc.ru/spb/rbctv_spb.m3u8
+#EXTINF:-1 tvg-id="Soyuz.ru" tvg-name="СОЮЗ" tvg-logo="" group-title="РОССИЯ",РЕГИОНАЛЬНЫЕ | СОЮЗ
+https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
+#EXTINF:-1 tvg-id="MuzSoyuz.ru" tvg-name="МУЗ СОЮЗ" tvg-logo="" group-title="РОССИЯ",РЕЛЕГИОЗНЫЕ | МУЗ СОЮЗ
+https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
+#EXTINF:-1 tvg-id="HopeChannelRussia.ru" tvg-name="НАДЕЖДА" tvg-logo="" group-title="РОССИЯ",РЕЛЕГИОЗНЫЕ | НАДЕЖДА
+https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+#EXTINF:-1 tvg-id="RadostMoya.ru" tvg-name="RADOST MOYA" tvg-logo="" group-title="РОССИЯ",РЕЛЕГИОЗНЫЕ | РАДОСТЬ МОЯ
+https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
+#EXTINF:-1 tvg-id="Spas.ru" tvg-name="SPAS" tvg-logo="" group-title="РОССИЯ",РЕЛЕГИОЗНЫЕ | СПАС
+https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
+#EXTINF:-1 tvg-id="3ABNRussia.ru" tvg-name="ТРИ АНГЕЛА" tvg-logo="" group-title="РОССИЯ",РЕЛЕГИОЗНЫЕ | ТРИ АНГЕЛА
+https://hls.tv.3angels.ru/stream.m3u8
+#EXTINF:-1 tvg-id="HopeChannelRussia.ru" tvg-name="НАДЕЖДА" tvg-logo="" group-title="РОССИЯ",РЕЛЕГИОЗНЫЕ|НАДЕЖДА
+https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+#EXTINF:-1 tvg-id="TsargradTV.ru" tvg-name="TSARGRAD TV" tvg-logo="" group-title="РОССИЯ",РЕЛИГИЯ|ЦАРЬГРАД
+https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https
+#EXTINF:-1 tvg-id="RZDTV.ru" tvg-name="РЖД ТВ" tvg-logo="" group-title="РОССИЯ",РЖД ТВ
+http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="RZDTV.ru" tvg-name="РЖД ТВ" tvg-logo="" group-title="РОССИЯ",РЖД ТВ
+http://hls.tva.cdnvideo.ru/tva/tva.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="Russkiyroman.ru" tvg-name="RUSSKIY ROMAN" tvg-logo="" group-title="РОССИЯ",РУССКИЙ РОМАН
+https://vod.tuva.ru/rusroman/index.m3u8
+#EXTINF:-1 tvg-id="S1.ru" tvg-name="С1 (СУРГУТ)" tvg-logo="" group-title="РОССИЯ",С1 (СУРГУТ)
+https://sitv.ru/hls/stv.m3u8
+#EXTINF:-1 tvg-id="86.ru" tvg-name="ТЕЛЕКАНАЛ 86 (СУРГУТ)" tvg-logo="" group-title="РОССИЯ",С 86 (СУРГУТ)
+https://sitv.ru/hls/s86.m3u8
+#EXTINF:-1 tvg-id="GuberniaSamara.ru" tvg-name="ГУБЕРНИЯ (САМАРА)" tvg-logo="" group-title="РОССИЯ",САМАРА 450
+http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="SamaraGIS.ru" tvg-name="САМАРА ГИС" tvg-logo="" group-title="РОССИЯ",САМАРА ГИС
+https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="SanktPeterburg.ru" tvg-name="SANKT-PETERBURG HD" tvg-logo="" group-title="РОССИЯ",САНКТ-ПЕТЕРБУРГ
+https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Sever.ru" tvg-name="СЕВЕР (НАРЬЯН-МАР)" tvg-logo="" group-title="РОССИЯ",СЕВЕР (НАРЬЯН-МАР)
+https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Simferopol24.ru" tvg-name="СИМФЕРОПОЛЬ 24" tvg-logo="" group-title="РОССИЯ",СИМФЕРОПОЛЬ 24
+https://simf.1tvcrimea.ru/simferopol24.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Detskoe.ru" tvg-name="SMOTRIM 100% DETSKOE" tvg-logo="" group-title="РОССИЯ",СМОТРИМ | 100% ДЕТСКОЕ
+https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Klassika.ru" tvg-name="SMOTRIM 100% KLASSIKA" tvg-logo="" group-title="РОССИЯ",СМОТРИМ | 100% КЛАССИКА
+https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Lyubov.ru" tvg-name="SMOTRIM 100% LYUBOV" tvg-logo="" group-title="РОССИЯ",СМОТРИМ | 100% ЛЮБОВЬ
+https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Muzhskoe.ru" tvg-name="SMOTRIM 100% MUZHSKOE" tvg-logo="" group-title="РОССИЯ",СМОТРИМ | 100% МУЖСКОЕ
+https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Prazdnik.ru" tvg-name="SMOTRIM 100% PRAZDNIK" tvg-logo="" group-title="РОССИЯ",СМОТРИМ | 100% ПРАЗДНИК
+https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Fakty.ru" tvg-name="SMOTRIM 100% FAKTY" tvg-logo="" group-title="РОССИЯ",СМОТРИМ | 100% ФАКТЫ
+https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8
+#EXTINF:-1 tvg-id="Sochi24.ru" tvg-name="СОЧИ 24 HD" tvg-logo="" group-title="РОССИЯ",СОЧИ 24 HD
+http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SochiLive.ru" tvg-name="SOCHI LIVE HD" tvg-logo="" group-title="РОССИЯ",СОЧИ LIVE
+http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8
+#EXTINF:-1 tvg-id="BelRos.ru" tvg-name="BELROS" tvg-logo="" group-title="РОССИЯ",СОЮЗНЫЙ
+https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
+#EXTINF:-1 tvg-id="StranaFM.ru" tvg-name="СТРАНА FM" tvg-logo="" group-title="РОССИЯ",СТРАНА ТВ
+http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="Subbota.ru" tvg-name="SUBBOTA!" tvg-logo="" group-title="РОССИЯ",СУББОТА!
+http://217.114.191.150/Subbota/index.m3u8
+#EXTINF:-1 tvg-id="Subbota.ru" tvg-name="SUBBOTA!" tvg-logo="" group-title="РОССИЯ",СУББОТА!
+https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
+#EXTINF:-1 tvg-id="Tamyr.ru" tvg-name="ТАМЫР (УФА)" tvg-logo="" group-title="РОССИЯ",ТАМЫР (УФА)
+https://bstonline.mediacdn.ru/cdn/tamyr/playlist.m3u8
+#EXTINF:-1 tvg-id="ShchyolkovskoeTV.ru" tvg-name="ЩЁЛКОВСКОЕ ТВ" tvg-logo="" group-title="РОССИЯ",ТВ41
+http://stream0.tv41.ru/live.m3u8
+#EXTINF:-1 tvg-id="TVK.ru" tvg-name="ТВК 24" tvg-logo="" group-title="РОССИЯ",ТВК HD
+https://air.tvk6.ru/tvk24/playlist.m3u8
+#EXTINF:-1 tvg-id="TvoeTV.ru" tvg-name="ТВОЕ TV HD" tvg-logo="" group-title="РОССИЯ",ТВОЕ ТВ
+http://tvoetv.space:8080/tvoetv/index.m3u8
+#EXTINF:-1 tvg-id="TvoyeTVYumor.ru" tvg-name="ТВОЕ ТВ ЮМОР" tvg-logo="" group-title="РОССИЯ",ТВОЕ ТВ ЮМОР
+http://tvoetv.space:8080/tvoetv_humor/index.m3u8
+#EXTINF:-1 tvg-id="TeleDom.ru" tvg-name="TELEDOM" tvg-logo="" group-title="РОССИЯ",ТЕЛЕДОМ
+https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
+#EXTINF:-1 tvg-id="ShoppingLive.ru" tvg-name="SHOPPING LIVE" tvg-logo="" group-title="РОССИЯ",ТЕЛЕМАГАЗИНЫ | SHOPPING LIVE
+http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
+#EXTINF:-1 tvg-id="VitrinaTV.ru" tvg-name="VITRINA TV" tvg-logo="" group-title="РОССИЯ",ТЕЛЕМАГАЗИНЫ | VITRINA TV
+https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8
+#EXTINF:-1 tvg-id="Yuvelirochka.ru" tvg-name="ЮВЕЛИРОЧКА ТВ" tvg-logo="" group-title="РОССИЯ",ТЕЛЕМАГАЗИНЫ | ЮВЕЛИРОЧКА ТВ
+https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
+#EXTINF:-1 tvg-id="Telplus.ru" tvg-name="ТЕЛПЛЮС ТВ (АСТРАХАНЬ)" tvg-logo="" group-title="РОССИЯ",ТЕЛПЛЮС ТВ (АСТРАХАНЬ)
+https://streaming.astrakhan.ru/telplushd/playlist.m3u8
+#EXTINF:-1 tvg-id="TKR.ru" tvg-name="ТКР (РЯЗАНЬ)" tvg-logo="" group-title="РОССИЯ",ТКР (РЯЗАНЬ)
+http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="TNVTatarstan.ru" tvg-name="TNV-TATARSTAN" tvg-logo="" group-title="РОССИЯ",ТНВ ТАТАРСТАН
+https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
+#EXTINF:-1 tvg-id="Tolk.ru" tvg-name="ТОЛК HD" tvg-logo="" group-title="РОССИЯ",ТОЛК
+http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="555.ru" tvg-name="ТЕЛЕРАДИОКОМПАНИЯ 555 (АЛУШТА)" tvg-logo="" group-title="РОССИЯ",ТРК «555» (АЛУШТА)
+http://trk555.tv:8888/live
+#EXTINF:-1 tvg-id="StarCinema.ru" tvg-name="STAR CINEMA" tvg-logo="" group-title="РОССИЯ",УКРАИНА | STAR CINEMA
+https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
+#EXTINF:-1 tvg-id="StarFamily.ru" tvg-name="STAR FAMILY" tvg-logo="" group-title="РОССИЯ",УКРАИНА | STAR FAMILY
+https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
+#EXTINF:-1 tvg-id="Zvezda.ru" tvg-name="ZVEZDA HD" tvg-logo="" group-title="РОССИЯ",ФЕДЕРАЛЬНЫЕ | ЗВЕЗДА
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:-1 tvg-id="карусель.ru" tvg-name="карусель" tvg-logo="" group-title="РОССИЯ",ФЕДЕРАЛЬНЫЕ | КАРУСЕЛЬ
+http://185.37.150.46/Karusel/index.m3u8
+#EXTINF:-1 tvg-id="карусель.ru" tvg-name="карусель" tvg-logo="" group-title="РОССИЯ",ФЕДЕРАЛЬНЫЕ | КАРУСЕЛЬ
+https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-name="NTV HD" tvg-logo="" group-title="РОССИЯ",ФЕДЕРАЛЬНЫЕ | НТВ HD
+https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
+#EXTINF:-1 tvg-id="NTV.ru" tvg-name="NTV HD" tvg-logo="" group-title="РОССИЯ",ФЕДЕРАЛЬНЫЕ | НТВ HD
+https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-name="NTV SD" tvg-logo="" group-title="РОССИЯ",ФЕДЕРАЛЬНЫЕ | НТВ HD
+https://cdn.ntv.ru/ntv-spb/index.m3u8
+#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-name="CHANNEL ONE" tvg-logo="" group-title="РОССИЯ",ФЕДЕРАЛЬНЫЕ | ПЕРВЫЙ КАНАЛ
+http://178.217.49.7/1/index.m3u8
+#EXTINF:-1 tvg-id="Friday.ru" tvg-name="ПЯТНИЦА!" tvg-logo="" group-title="РОССИЯ",ФЕДЕРАЛЬНЫЕ | ПЯТНИЦА!
+https://vod.tuva.ru/friday/index.m3u8
+#EXTINF:-1 tvg-id="Channel5International.ru" tvg-name="CHANNEL 5 INTERNATIONAL" tvg-logo="" group-title="РОССИЯ",ФЕДЕРАЛЬНЫЕ | ПЯТЫЙ КАНАЛ
+http://178.134.1.158:8081/5channel/index.m3u8
+#EXTINF:-1 tvg-id="RENTV.ru" tvg-name="REN TV" tvg-logo="" group-title="РОССИЯ",ФЕДЕРАЛЬНЫЕ | РЕН ТВ
+http://185.23.80.23:8080/REN/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="RUSSIA-1 HD" tvg-logo="" group-title="РОССИЯ",ФЕДЕРАЛЬНЫЕ | РОССИЯ 1 HD
+https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
+#EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="RUSSIA-K HD" tvg-logo="" group-title="РОССИЯ",ФЕДЕРАЛЬНЫЕ | РОССИЯ К
+https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
+#EXTINF:-1 tvg-id="STS.ru" tvg-name="STS" tvg-logo="" group-title="РОССИЯ",ФЕДЕРАЛЬНЫЕ | СТС
+http://tshift-1.telecoma.tv/sts/index.m3u8
+#EXTINF:-1 tvg-id="TVCentr.ru" tvg-name="ТВ ЦЕНТР" tvg-logo="" group-title="РОССИЯ",ФЕДЕРАЛЬНЫЕ | ТВ ЦЕНТР
+https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCentr.ru" tvg-name="TV CENTR" tvg-logo="" group-title="РОССИЯ",ФЕДЕРАЛЬНЫЕ | ТВ ЦЕНТР
+https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="HuzurTV.ru" tvg-name="ХУЗУР ТВ" tvg-logo="" group-title="РОССИЯ",ХУЗУР ТВ
+https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="U.ru" tvg-name="U" tvg-logo="" group-title="РОССИЯ",Ю
+https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
+#EXTINF:-1 tvg-id="U.ru" tvg-name="U" tvg-logo="" group-title="РОССИЯ",Ю
+http://178.134.1.158:8081/U/index.m3u8
+8
