@@ -1,92 +1,14 @@
-#EXTM3U url-tvg="https://iptvx.one,http://epg.one,https://github.com,https://b-cdn.net"
+#EXTM3U url-tvg="https://iptvx.one,http://epg.one,https://github.com"
 
-#EXTINF:-1 tvg-id="2na2" tvg-name="2X2" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8
-#EXTINF:-1 tvg-id="2na2-pl2" tvg-name="2X2 (+2)" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (+2)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_2/variant.m3u8
-#EXTINF:-1 tvg-id="2na2" tvg-name="2X2 (+2)" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (+2)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_2/variant.m3u8
-#EXTINF:-1 tvg-id="2na2-pl4" tvg-name="2X2 (+4)" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (+4)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_4/variant.m3u8
-#EXTINF:-1 tvg-id="2na2" tvg-name="2X2 (+4)" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (+4)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_4/variant.m3u8
-#EXTINF:-1 tvg-id="2na2-pl7" tvg-name="2X2 (+7)" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (+7)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_7/variant.m3u8
-#EXTINF:-1 tvg-id="2na2" tvg-name="2X2 (+7)" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (+7)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_7/variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="2X2 (-1)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (-1)
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-3600
-#EXTINF:-1 tvg-id="" tvg-name="2X2 (-2)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (-2)
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-7200
-#EXTINF:-1 tvg-id="" tvg-name="2X2 (-3)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (-3)
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-10800
-#EXTINF:-1 tvg-id="" tvg-name="2X2 (-4)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (-4)
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-14400
-#EXTINF:-1 tvg-id="" tvg-name="2X2 (-5)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (-5)
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-18000
-#EXTINF:-1 tvg-id="" tvg-name="2X2 (-6)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (-6)
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-21600
-#EXTINF:-1 tvg-id="" tvg-name="2X2 (-7)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (-7)
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-25200
-#EXTINF:-1 tvg-id="" tvg-name="2X2 (-8)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (-8)
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-28800
-#EXTINF:-1 tvg-id="" tvg-name="2X2 (-9)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (-9)
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-32400
-#EXTINF:-1 tvg-id="" tvg-name="2X2 (-10)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (-10)
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-36000
-#EXTINF:-1 tvg-id="" tvg-name="2X2 (-11)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (-11)
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-39600
-#EXTINF:-1 tvg-id="" tvg-name="2X2 (-12)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (-12)
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-43200
-#EXTINF:-1 tvg-id="" tvg-name="2X2 (-13)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (-13)
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-46800
-#EXTINF:-1 tvg-id="" tvg-name="2X2 (-14)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (-14)
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-50400
-#EXTINF:-1 tvg-id="" tvg-name="2X2 (-15)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (-15)
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-57600
-#EXTINF:-1 tvg-id="" tvg-name="2X2 (-16)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2X2 (-16)
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-61200
-#EXTINF:-1 tvg-id="" tvg-name="5 КАНАЛ" tvg-logo="http://fe-ct.svc.iptv.rt.ru/images/broadcastChannel1575982656757.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",5 КАНАЛ
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8?version=2
 #EXTINF:-1 tvg-id="" tvg-name="6 ТВ" tvg-logo="" group-title="WINK",6 ТВ
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://s97982.cdn.ngenix.net/hls/CH_R27_OTT_DV_HVSK_6TV/variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="7 КАНАЛ МОЙ (КРАСНОЯРСК)" tvg-logo="" group-title="WINK",7 КАНАЛ МОЙ (КРАСНОЯРСК)
+#EXTINF:-1 tvg-id="" tvg-name="7 КАНАЛ МОЙ (КРАСНОЯРСК)" tvg-logo="" group-title="WINK",7 КАНАЛ МОЙ КРАСНОЯРСК
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://dmi3y-tv.online/hls/zabava/region/KRSK/CH_7CHANNELHD.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="7 КАНАЛ МОЙ КРАСНОЯРСК" tvg-logo="" group-title="WINK",7 КАНАЛ МОЙ КРАСНОЯРСК
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R13_OTT_SIB_KRSK_RENTV/variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="8 КАНАЛ" tvg-logo="" group-title="WINK",8 КАНАЛ
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_OTT8KANAL/variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="8 КАНАЛ (ВЛАДИВОСТОК)" tvg-logo="" group-title="WINK",8 КАНАЛ (ВЛАДИВОСТОК)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-https://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_OTT8KANAL/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="8 КАНАЛ (КРАСНОЯРСКИЙ КРАЙ)" tvg-logo="" group-title="WINK",8 КАНАЛ (КРАСНОЯРСКИЙ КРАЙ)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R02_OTT_SIB_KRSK_8CHANNEL/variant.m3u8
@@ -99,42 +21,12 @@ https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_12CHANNEL/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="12 КАНАЛ" tvg-logo="" group-title="WINK",12 КАНАЛ
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_OMSK_12CHANNEL/variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="12 КАНАЛ (ЧЕРЕПОВЕЦ)" tvg-logo="" group-title="WINK",12 КАНАЛ (ЧЕРЕПОВЕЦ)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-https://rt-nw-vol-htlive.cdn.ngenix.net/hls/CH_R01_12CHANNEL/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="31 КАНАЛ (ЧЕЛЯБИНСК)" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",31 КАНАЛ (ЧЕЛЯБИНСК)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_31TVK_CHEL/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="450 (САМАРА 450)" tvg-logo="" group-title="WINK",450 (САМАРА 450)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R02_GUBERNIA/variant.m3u8
-#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN (рус)" tvg-logo="" group-title="WINK",CGTN (РУС)
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://zabava-htlive.cdn.ngenix.net/hls/CH_CGTNRUS/variant.m3u8
-#EXTINF:-1 tvg-id="cctv-ru" tvg-name="CGTN RUSSIAN" tvg-logo="http://fe-mos.svc.iptv.rt.ru/images/broadcastChannel1573808607046.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",CGTN RUSSIAN
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-https://zabava-htlive.cdn.ngenix.net/hls/CH_CGTNRUS/variant.m3u8
-#EXTINF:-1 tvg-id="Channel5.ru" tvg-name="CHANNEL 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5-tv_logo_%282023%29.svg/960px-5-tv_logo_%282023%29.svg.png" group-title="WINK" tvg-country="RU" tvg-language="Russian" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",CHANNEL 5
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
-#EXTINF:-1 tvg-id="Che.ru" tvg-name="CHE!" tvg-logo="https://i.imgur.com/ZOcDGpB.png" group-title="WINK" tvg-country="RU" tvg-language="Russian" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",CHE!
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
-#EXTINF:-1 tvg-id="Domashniy.ru" tvg-name="DOMASHNIY" tvg-logo="https://i.imgur.com/WaLwOyt.jpeg" group-title="WINK" tvg-country="RU" tvg-language="Russian" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",DOMASHNIY
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
-#EXTINF:-1 tvg-id="Kuban24.ru" tvg-name="KUBAN 24" tvg-logo="https://i.imgur.com/atzrXcz.png" group-title="WINK" tvg-country="RU" tvg-language="Russian",KUBAN 24
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
-#EXTINF:-1 tvg-id="Mir.ru" tvg-name="MIR" tvg-logo="https://i.imgur.com/AqWaJT8.png" group-title="WINK" tvg-country="RU" tvg-language="Russian" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",MIR
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_7/variant.m3u8
-#EXTINF:-1 tvg-id="OTR.ru" tvg-name="OTR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/OTR_2025_logo.svg" group-title="WINK" tvg-country="RU" tvg-language="Russian",OTR
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
-#EXTINF:-1 tvg-id="rtd-hd" tvg-name="RTД HD" tvg-logo="http://fe-mos.svc.iptv.rt.ru/images/broadcastChannel1456474460767.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",RTД HD
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-https://zabava-htlive.cdn.ngenix.net/hls/CH_RTDHD/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TMTV" tvg-logo="" group-title="WINK",TMTV
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R03_OTT_VLG_KZN_TMTV/variant.m3u8?version2
@@ -144,9 +36,6 @@ https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R03_TMTV/variant.m3u8
 #EXTINF:-1 tvg-id="TNT4.ru" tvg-name="TNT4" tvg-logo="https://i.imgur.com/gBokU5i.png" group-title="WINK" tvg-country="RU" tvg-language="Russian" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",TNT4
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TV ГУБЕРНИЯ" tvg-logo="" group-title="WINK",TV ГУБЕРНИЯ (ВОРОНЕЖ)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_VRZH_TVGUBERNIYA/variant.m3u8
 #EXTINF:-1 tvg-id="TV3.ru" tvg-name="TV-3" tvg-logo="https://i.imgur.com/JLAvq8O.png" group-title="WINK" tvg-country="RU" tvg-language="Russian" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",TV-3
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
@@ -252,9 +141,6 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
 #EXTINF:-1 "tvg-id="Всё ТВ" tvg-id="Всё ТВ" tvg-name="ВСЁ ТВ ТРЕЙЛЕРЫ" tvg-logo="https://images.iptv.rt.ru/images/ch4dk93mhk079s3jpo50.png" group-title="WINK" catchup="append" catchup-days="1" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ВСЁ ТВ ТРЕЙЛЕРЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
-#EXTINF:-1АРГУС"" tvg-id="" tvg-name="ВТК 41" tvg-logo="" group-title="WINK",ВТК 41 "АРГУС"
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_ARGUS/variant.m3u8
 #EXTINF:-1 tvg-id="glazami-turista" tvg-name="ГЛАЗАМИ ТУРИСТА" tvg-logo="" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ГЛАЗАМИ ТУРИСТА
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_GLAZAMITURISTAHD/variant.m3u8
@@ -447,6 +333,9 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_MATIDITYA/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="МАТУР ТВ" tvg-logo="" group-title="WINK",МАТУР ТВ
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://s45177.cdn.ngenix.net/hls/CH_R02_MATURTV/variant.m3u8
+#EXTINF:-1 tvg-id="Mir.ru" tvg-name="MIR" tvg-logo="https://i.imgur.com/AqWaJT8.png" group-title="WINK" tvg-country="RU" tvg-language="Russian" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",МИР
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_7/variant.m3u8
 #EXTINF:-1 tvg-id="mir-pl2" tvg-name="МИР (+2)" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",МИР (+2)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_2/variant.m3u8
@@ -558,6 +447,9 @@ https://s91030.cdn.ngenix.net/hls/CH_R25_OTT_DV_VLD_OTV/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ОТВ-САХАЛИН" tvg-logo="" group-title="WINK",ОТВ-САХАЛИН
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://s14553.cdn.ngenix.net/hls/CH_R65_OTT_DV_SLIN_OTV_SLIN/variant.m3u8
+#EXTINF:-1 tvg-id="OTR.ru" tvg-name="OTR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/OTR_2025_logo.svg" group-title="WINK" tvg-country="RU" tvg-language="Russian",ОТР
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
 #EXTINF:-1 tvg-id="otr" tvg-name="ОТР (АСТРАХАНЬ)" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ОТР (АСТРАХАНЬ)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-sth-astrh-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_ASTRH_OTR/variant.m3u8
@@ -639,6 +531,75 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_RADIOROMANTIKA/variant.m3u8?version=
 #EXTINF:0drm="1" tvg-id="" tvg-name="РАДИО ROMANTIKA" tvg-logo="http://fe-nw.svc.iptv.rt.ru/mrf-nw-200001-200001/images//c365x205/broadcastChannel1601473905553.png" group-title="WINK" 0drm="1" drm="1",РАДИО ROMANTIKA
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RADIOROMANTIKA/variant.m3u8
+#EXTINF:-1 tvg-id="2na2" tvg-name="2X2" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8
+#EXTINF:-1 tvg-id="2na2-pl2" tvg-name="2X2 (+2)" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (+2)
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_2/variant.m3u8
+#EXTINF:-1 tvg-id="2na2" tvg-name="2X2 (+2)" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (+2)
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_2/variant.m3u8
+#EXTINF:-1 tvg-id="2na2-pl4" tvg-name="2X2 (+4)" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (+4)
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_4/variant.m3u8
+#EXTINF:-1 tvg-id="2na2" tvg-name="2X2 (+4)" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (+4)
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_4/variant.m3u8
+#EXTINF:-1 tvg-id="2na2-pl7" tvg-name="2X2 (+7)" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (+7)
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_7/variant.m3u8
+#EXTINF:-1 tvg-id="2na2" tvg-name="2X2 (+7)" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (+7)
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_7/variant.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="2X2 (-1)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (-1)
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-3600
+#EXTINF:-1 tvg-id="" tvg-name="2X2 (-2)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (-2)
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-7200
+#EXTINF:-1 tvg-id="" tvg-name="2X2 (-3)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (-3)
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-10800
+#EXTINF:-1 tvg-id="" tvg-name="2X2 (-4)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (-4)
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-14400
+#EXTINF:-1 tvg-id="" tvg-name="2X2 (-5)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (-5)
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-18000
+#EXTINF:-1 tvg-id="" tvg-name="2X2 (-6)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (-6)
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-21600
+#EXTINF:-1 tvg-id="" tvg-name="2X2 (-7)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (-7)
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-25200
+#EXTINF:-1 tvg-id="" tvg-name="2X2 (-8)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (-8)
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-28800
+#EXTINF:-1 tvg-id="" tvg-name="2X2 (-9)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (-9)
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-32400
+#EXTINF:-1 tvg-id="" tvg-name="2X2 (-10)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (-10)
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-36000
+#EXTINF:-1 tvg-id="" tvg-name="2X2 (-11)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (-11)
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-39600
+#EXTINF:-1 tvg-id="" tvg-name="2X2 (-12)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (-12)
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-43200
+#EXTINF:-1 tvg-id="" tvg-name="2X2 (-13)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (-13)
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-46800
+#EXTINF:-1 tvg-id="" tvg-name="2X2 (-14)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (-14)
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-50400
+#EXTINF:-1 tvg-id="" tvg-name="2X2 (-15)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (-15)
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-57600
+#EXTINF:-1 tvg-id="" tvg-name="2X2 (-16)" tvg-logo="http://epg.it999.ru/img/323.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РАЗВЛЕКАТЕЛЬНЫЕ | 2X2 (-16)
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2&offset=-61200
 #EXTINF:-1 tvg-id="rgvk-dagestan" tvg-name="РГВК ДАГЕСТАН" tvg-logo="http://fe-sth.svc.iptv.rt.ru/images/broadcastChannel1494852051009.png" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РГВК ДАГЕСТАН
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-sth-mahachk-htlive.cdn.ngenix.net/hls/CH_R01_DAGESTAN/variant.m3u8
@@ -648,6 +609,18 @@ https://rt-sth-mahachk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_MAHACHK_DAGESTAN
 #EXTINF:-1 tvg-id="" tvg-name="РЕГИОН 29" tvg-logo="" group-title="WINK",РЕГИОН 29
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-nw-arkh-htlive.cdn.ngenix.net/hls/CH_R02_PRAVDASEVERA/variant.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="12 КАНАЛ (ЧЕРЕПОВЕЦ)" tvg-logo="" group-title="WINK",РЕГИОНАЛЬНЫЕ | 12 КАНАЛ (ЧЕРЕПОВЕЦ)
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://rt-nw-vol-htlive.cdn.ngenix.net/hls/CH_R01_12CHANNEL/variant.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV ГУБЕРНИЯ" tvg-logo="" group-title="WINK",РЕГИОНАЛЬНЫЕ | TV ГУБЕРНИЯ (ВОРОНЕЖ)
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_VRZH_TVGUBERNIYA/variant.m3u8
+#EXTINF:-1АРГУС"" tvg-id="" tvg-name="ВТК 41" tvg-logo="" group-title="WINK",РЕГИОНАЛЬНЫЕ | ВТК 41 "АРГУС"
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_ARGUS/variant.m3u8
+#EXTINF:-1 tvg-id="Kuban24.ru" tvg-name="KUBAN 24" tvg-logo="https://i.imgur.com/atzrXcz.png" group-title="WINK" tvg-country="RU" tvg-language="Russian",РЕГИОНАЛЬНЫЕ | КУБАНЬ 24
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
 #EXTINF:-1 tvg-id="rentv-pl2" tvg-name="РЕН ТВ (ЕКАТЕРИНБУРГ)" tvg-logo="" group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РЕН ТВ (ЕКАТЕРИНБУРГ)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R02_OTT_RENTV_EKT/variant.m3u8
@@ -1065,6 +1038,9 @@ https://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TUMVR_URAL_TUM/variant.
 #EXTINF:-1 tvg-id="" tvg-name="УДМУРТИЯ" tvg-logo="" group-title="WINK",УДМУРТИЯ
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-vlg-izhsk-htlive.cdn.ngenix.net/hls/CH_R03_MYUDMURTIA/variant.m3u8
+#EXTINF:-1 tvg-id="Domashniy.ru" tvg-name="DOMASHNIY" tvg-logo="https://i.imgur.com/WaLwOyt.jpeg" group-title="WINK" tvg-country="RU" tvg-language="Russian" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ФЕДЕРАДЬНЫЕ | ДОМАШНИЙ
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
 #EXTINF:-1group-title="WINK"catchup="append" tvg-id="domashny" tvg-name="ДОМАШНИЙ" tvg-logo="" group-title="WINK" -1group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ФЕДЕРАЛЬНЫЕ | ДОМАШНИЙ
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
@@ -1821,6 +1797,12 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA_4/variant.m3u8?version=2
 #EXTINF:-1group-title="WINK"catchup="append" tvg-id="piatnica-pl7" tvg-name="ПЯТНИЦА! (+7)" tvg-logo="" group-title="WINK" -1group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ФЕДЕРАЛЬНЫЕ | ПЯТНИЦА!! (+7)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_FRIDAY_7/variant.m3u8
+#EXTINF:-1 tvg-id="Channel5.ru" tvg-name="CHANNEL 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5-tv_logo_%282023%29.svg/960px-5-tv_logo_%282023%29.svg.png" group-title="WINK" tvg-country="RU" tvg-language="Russian" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ФЕДЕРАЛЬНЫЕ | ПЯТЫЙ КАНАЛ
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="5 КАНАЛ" tvg-logo="http://fe-ct.svc.iptv.rt.ru/images/broadcastChannel1575982656757.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ФЕДЕРАЛЬНЫЕ | ПЯТЫЙ КАНАЛ
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8?version=2
 #EXTINF:-1group-title="WINK"catchup="append" tvg-id="5kanal-ru" tvg-name="ПЯТЫЙ КАНАЛ" tvg-logo="" group-title="WINK" -1group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ФЕДЕРАЛЬНЫЕ | ПЯТЫЙ КАНАЛ
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
@@ -2604,6 +2586,9 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8?version=2&offset=
 #EXTINF:-1 tvg-id="" tvg-name="ЧЕ (-16)" tvg-logo="https://iptvx.one/icn/che.png" group-title="WINK" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ЧЕ (-16)
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8?version=2&offset=-61200
+#EXTINF:-1 tvg-id="Che.ru" tvg-name="CHE!" tvg-logo="https://i.imgur.com/ZOcDGpB.png" group-title="WINK" tvg-country="RU" tvg-language="Russian" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ЧЕ!
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
 #EXTINF:-1group-title="WINK"catchup="append" tvg-id="che" tvg-name="ЧЕ!" tvg-logo="" group-title="WINK" -1group-title="WINK" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ЧЕ!
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
