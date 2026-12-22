@@ -1,1 +1,6 @@
+#EXTM3U url-tvg="https://iptvx.one,http://epg.one,https://github.com,https://b-cdn.net"
 
+#EXTINF:0 tvg-id="" tvg-name="МУЛЬТАШЕЧКИ" tvg-logo="" group-title="RUTUBE",ДЕТСКИЕ | МУЛЬТАШЕЧКИ
+https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=-_d4th7yEfmrtKRcPuGcMQ&e=2097719816&scheme=https
+#EXTINF:0 tvg-id="" tvg-name="МУЛЬТИМЕЙШН" tvg-logo="" group-title="RUTUBE",ДЕТСКИЕ | МУЛЬТИМЕЙШН
+https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=nsAeJZ4pMQoYt2_sVun4wg&e=2097719867&scheme=https
