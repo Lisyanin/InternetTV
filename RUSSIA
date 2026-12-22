@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://iptvx.one,http://epg.one,https://github.com"
+#EXTM3U url-tvg="https://iptvx.one,http://epg.one,https://github.com,https://b-cdn.net"
 
 #EXTINF:-1 tvg-id="2x2.ru" tvg-name="2X2" tvg-logo="" group-title="РОССИЯ",2X2
 https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
@@ -160,15 +160,15 @@ https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
 https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="NST.ru" tvg-name="NST" tvg-logo="" group-title="РОССИЯ",НСТ
 https://vod.tuva.ru/nst/index.m3u8
-#EXTINF:-1 tvg-id="UnknownRussia.ru" tvg-name="UNKNOWN RUSSIA HD" tvg-logo="" group-title="РОССИЯ",НТВ|НТВ НЕИЗВЕСТНАЯ РОССИЯ
+#EXTINF:-1 tvg-id="UnknownRussia.ru" tvg-name="UNKNOWN RUSSIA HD" tvg-logo="" group-title="РОССИЯ",НТВ | НТВ НЕИЗВЕСТНАЯ РОССИЯ
 http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
-#EXTINF:-1 tvg-id="NTVHit.ru" tvg-name="NTV-HIT" tvg-logo="" group-title="РОССИЯ",НТВ|НТВ ХИТ
+#EXTINF:-1 tvg-id="NTVHit.ru" tvg-name="NTV-HIT" tvg-logo="" group-title="РОССИЯ",НТВ | НТВ ХИТ
 http://178.134.1.158:8081/ntvhit/index.m3u8
 #EXTINF:-1 tvg-id="NTM.ru" tvg-name="НТМ (НАРОДНОЕ ТЕЛЕВИДЕНИЕ МОРДОВИИ)" tvg-logo="" group-title="РОССИЯ",НТМ (НАРОДНОЕ ТЕЛЕВИДЕНИЕ МОРДОВИИ)
 https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="NTS.ru" tvg-name="НТС (СЕВАСТОПОЛЬ)" tvg-logo="" group-title="РОССИЯ",НТС (СЕВАСТОПОЛЬ)
 https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Prosveshchenie.ru" tvg-name="PROSVESHCHENIE" tvg-logo="" group-title="РОССИЯ",ОБРАЗОВАТЕЛЬНЫЕ|ПРОСВЕЩЕНИЕ
+#EXTINF:-1 tvg-id="Prosveshchenie.ru" tvg-name="PROSVESHCHENIE" tvg-logo="" group-title="РОССИЯ",ОБРАЗОВАТЕЛЬНЫЕ | ПРОСВЕЩЕНИЕ
 http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 #EXTINF:-1 tvg-id="OSN.ru" tvg-name="ОСН" tvg-logo="" group-title="РОССИЯ",ОСН
 http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
@@ -180,13 +180,13 @@ https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="продвижение.ru" tvg-name="продвижение" tvg-logo="" group-title="РОССИЯ",ПРОДВИЖЕНИЕ
 https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
+#EXTINF:-1 tvg-id="VestiFM.ru" tvg-name="VESTI FM" tvg-logo="" group-title="РОССИЯ",РАДИО | ВЕСТИ FM
+https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
+#EXTINF:-1 tvg-id="Radio1.ru" tvg-name="RADIO 1" tvg-logo="" group-title="РОССИЯ",РАДИО | ПЕРВОЕ ПОДМОСКОВНОЕ РАДИО
+https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
 #EXTINF:-1 tvg-id="HorosheeKino.ru" tvg-name="HOROSHEE KINO" tvg-logo="" group-title="РОССИЯ",РАДИО | РАДИО SPUTNIK
 https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
-#EXTINF:-1 tvg-id="VestiFM.ru" tvg-name="VESTI FM" tvg-logo="" group-title="РОССИЯ",РАДИО|ВЕСТИ FM
-https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
-#EXTINF:-1 tvg-id="Radio1.ru" tvg-name="RADIO 1" tvg-logo="" group-title="РОССИЯ",РАДИО|ПЕРВОЕ ПОДМОСКОВНОЕ РАДИО
-https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
-#EXTINF:-1 tvg-id="RadioRossii.ru" tvg-name="RADIO ROSSII" tvg-logo="" group-title="РОССИЯ",РАДИО|РАДИО РОССИИ
+#EXTINF:-1 tvg-id="RadioRossii.ru" tvg-name="RADIO ROSSII" tvg-logo="" group-title="РОССИЯ",РАДИО | РАДИО РОССИИ
 https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8
 #EXTINF:-1 tvg-id="RBKTV.ru" tvg-name="РБК-ТВ" tvg-logo="" group-title="РОССИЯ",РБК
 http://online-video.rbc.ru/online2/rbctv.m3u8
@@ -198,15 +198,15 @@ https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
 #EXTINF:-1 tvg-id="HopeChannelRussia.ru" tvg-name="НАДЕЖДА" tvg-logo="" group-title="РОССИЯ",РЕЛЕГИОЗНЫЕ | НАДЕЖДА
 https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+#EXTINF:-1 tvg-id="HopeChannelRussia.ru" tvg-name="НАДЕЖДА" tvg-logo="" group-title="РОССИЯ",РЕЛЕГИОЗНЫЕ | НАДЕЖДА
+https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
 #EXTINF:-1 tvg-id="RadostMoya.ru" tvg-name="RADOST MOYA" tvg-logo="" group-title="РОССИЯ",РЕЛЕГИОЗНЫЕ | РАДОСТЬ МОЯ
 https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
 #EXTINF:-1 tvg-id="Spas.ru" tvg-name="SPAS" tvg-logo="" group-title="РОССИЯ",РЕЛЕГИОЗНЫЕ | СПАС
 https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
 #EXTINF:-1 tvg-id="3ABNRussia.ru" tvg-name="ТРИ АНГЕЛА" tvg-logo="" group-title="РОССИЯ",РЕЛЕГИОЗНЫЕ | ТРИ АНГЕЛА
 https://hls.tv.3angels.ru/stream.m3u8
-#EXTINF:-1 tvg-id="HopeChannelRussia.ru" tvg-name="НАДЕЖДА" tvg-logo="" group-title="РОССИЯ",РЕЛЕГИОЗНЫЕ|НАДЕЖДА
-https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
-#EXTINF:-1 tvg-id="TsargradTV.ru" tvg-name="TSARGRAD TV" tvg-logo="" group-title="РОССИЯ",РЕЛИГИЯ|ЦАРЬГРАД
+#EXTINF:-1 tvg-id="TsargradTV.ru" tvg-name="TSARGRAD TV" tvg-logo="" group-title="РОССИЯ",РЕЛИГИЯ | ЦАРЬГРАД
 https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https
 #EXTINF:-1 tvg-id="RZDTV.ru" tvg-name="РЖД ТВ" tvg-logo="" group-title="РОССИЯ",РЖД ТВ
 http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
