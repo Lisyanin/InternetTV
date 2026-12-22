@@ -1,15 +1,62 @@
-#EXTM3U url-tvg="https://iptvx.one,http://epg.one,https://github.com,https://b-cdn.net" tvg-shift="+5" refresh="86400"
+#EXTM3U url-tvg="https://iptvx.one,http://epg.one,https://github.com" tvg-shift="+5" refresh="86400"
 
+#EXTINF:-1 tvg-id="" tvg-name="ID XTRA" tvg-logo="" group-title="RUTUBE",ID XTRA
+https://river-m9-rtk-d3115.rtbcdn.ru/stream/genetta-320.m9.rutube.ru/axYzSr1DEHBp6__yLjSX7w/1796128616/a91d58870b9a0d23b2309d020ac4b354/1080p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LUXURY SD" tvg-logo="" group-title="RUTUBE",LUXURY SD
+https://river-1.rutube.ru/stream/genetta-414.ntv.rutube.ru/Xs3RZycmTWUDAGnkCDDlpg/1796094184/5e5c002f266cbb781058c145b0522b5c/1080p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="NANO" tvg-logo="https://i.imgur.com/dYj3XDa.png" group-title="RUTUBE",NANO
+https://river-m9-rtk-328.rtbcdn.ru/stream/genetta-408.ntv.rutube.ru/9m5yUy8W9o0xiP6HQ14nGw/1796093980/cf958b6c9ae4504be5fc2c1de358a017/576p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RUTUBE TV" tvg-logo="https://pic.rtbcdn.ru/user/2025-04-09/77/e7/77e7a7d4b4bd430ae5c0af4a3e18d98c.png" group-title="RUTUBE",RUTUBE TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=YPDgd4QVqXcA3-uh10iMwQ&e=2095853937&scheme=https
+#EXTINF:-1 tvg-id="" tvg-name="RUTUBE TV" tvg-logo="https://pic.rtbcdn.ru/user/2025-04-09/77/e7/77e7a7d4b4bd430ae5c0af4a3e18d98c.png" group-title="RUTUBE",RUTUBE TV
+https://river-m9-rtk-328.rtbcdn.ru/stream/genetta-418.ntv.rutube.ru/CPGoM9c-d1n4voVKPi08bQ/1796086418/9ae8e8a6dc58bdad66190475f9872ecd/1080p_stream.m3u8
 #EXTINF:0 tvg-id="" tvg-name="МУЛЬТАШЕЧКИ" tvg-logo="" group-title="RUTUBE",ДЕТСКИЕ | МУЛЬТАШЕЧКИ
 https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=-_d4th7yEfmrtKRcPuGcMQ&e=2097719816&scheme=https
 #EXTINF:0 tvg-id="" tvg-name="МУЛЬТИМЕЙШН" tvg-logo="" group-title="RUTUBE",ДЕТСКИЕ | МУЛЬТИМЕЙШН
 https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=nsAeJZ4pMQoYt2_sVun4wg&e=2097719867&scheme=https
+#EXTINF:-1 tvg-id="" tvg-name="МИР" tvg-logo="" group-title="RUTUBE",МИР
+https://river-m9-rtk-352.rtbcdn.ru/stream/genetta-326.m9.rutube.ru/K36NCTZWpmIyybODwmvIMA/1796092825/afef67d151b5a607dee1ef0aa299a52c/1080p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="МИР 24" tvg-logo="" group-title="RUTUBE",МИР 24
+https://river-m9-rtk-353.rtbcdn.ru/stream/genetta-405.ntv.rutube.ru/d3EFdg1scWAItYPkMDqqOg/1796093104/43269ba8fb179e298b1e497f557e8d2d/1080p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="МУЗ-ТВ" tvg-logo="" group-title="RUTUBE",МУЗ-ТВ
+https://river-m9-rtk-d3115.rtbcdn.ru/stream/genetta-314.m9.rutube.ru/Xy4O_eUQWl2gAkwsghdmsQ/1796087961/df6fe73494a26f74da51573fd97b9baa/1080p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="НТВ" tvg-logo="" group-title="RUTUBE",НТВ
+https://river-m9-rtk-318.rtbcdn.ru/stream/genetta-315.m9.rutube.ru/7BJbLcrfR1PDsWzoW-8yLA/1796085422/c37cd74192c6bc3d6cd6077c0c4fd686/1080p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ОТР (RUTUBE 720P)" tvg-logo="" group-title="RUTUBE",ОТР (RUTUBE 720P)
+https://river-3-3103.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/qxM3Y-64Ma8-1GaW6B10eA/1796090746/faa934385b83f9e8a92f5484defae5fa/720p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ПЕРВЫЙ КАНАЛ (RUTUBE 720P)" tvg-logo="" group-title="RUTUBE",ПЕРВЫЙ КАНАЛ (RUTUBE 720P)
+https://river-m9-rtk-353.rtbcdn.ru/stream/genetta-311.m9.rutube.ru/kSjRHSbh7MjPBYMzaIpd3g/1796084469/c58f502c7bb34a8fcdd976b221fca292/720p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ПЯТНИЦА" tvg-logo="" group-title="RUTUBE",ПЯТНИЦА
+https://river-m9-rtk-318.rtbcdn.ru/stream/genetta-410.ntv.rutube.ru/OP0D9s1GxEczC0ED7sOabA/1796084004/9f87a9a0cecbe773be6fddcbd93585ac/1080p_stream.m3u8
+#EXTINF:-1 tvg-id="solovjinypomiot" tvg-name="СОЛОВЬЁВ LIVE" tvg-logo="" group-title="RUTUBE",СОЛОВЬЁВ LIVE
+https://river-m9-rtk-d3116.rtbcdn.ru/stream/genetta-311.m9.rutube.ru/rs9_gMnyGXzqOhdjcKEaXA/1796087847/c9b87c0b00cfff9b37f95b9c8e4eed42/1080p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="СПАС" tvg-logo="" group-title="RUTUBE",СПАС
+https://river-3-379.rtbcdn.ru/stream/genetta-326.m9.rutube.ru/HD70NuFnr3v0LosD-CidDA/1796091326/2bbfa9ebf9d79ade480d7281fcef1008/576p_stream.m3u8
+#EXTINF:-1 tvg-id="sts-love" tvg-name="СТС LOVE" tvg-logo="" group-title="RUTUBE",СТС LOVE
+https://river-m9-rtk-d3116.rtbcdn.ru/stream/genetta-312.m9.rutube.ru/p9EWF25QURFev-et6Vx25g/1796086496/32dc45cf878497abe1c9695e228f039b/576p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="СУББОТА!" tvg-logo="" group-title="RUTUBE",СУББОТА!
+https://river-m9-rtk-352.rtbcdn.ru/stream/genetta-319.m9.rutube.ru/kgJ5Ff4pGicAOQlCpRGPrA/1796093777/310744c10a5809da38aa445c952976da/1080p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ТВ3" tvg-logo="" group-title="RUTUBE",ТВ3
+https://river-m9-rtk-d3116.rtbcdn.ru/stream/genetta-318.m9.rutube.ru/hl9WMmuJ6zw5jBUUHgVMqg/1796086281/7bf12d9c050f9a7ef3728db5730432ae/1080p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ТНТ" tvg-logo="" group-title="RUTUBE",ТНТ
+https://river-m9-rtk-353.rtbcdn.ru/stream/genetta-318.m9.rutube.ru/mA72sduHlpSjnC_VJ0vEBA/1796083271/546602986e6a424d74d594876ddb3f04/1080p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ТНТ" tvg-logo="" group-title="RUTUBE",ТНТ
+https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=K-z3nz49R1oGQ-5yPSd8pg&e=2082157024&scheme=https
+#EXTINF:-1 tvg-id="tnt4" tvg-name="ТНТ4" tvg-logo="" group-title="RUTUBE",ТНТ4
+https://river-m9-rtk-d3116.rtbcdn.ru/stream/genetta-410.ntv.rutube.ru/OwKOqv7VsC15k6LbSHhkSw/1796084235/c801a7087e29a097192d74c270fbc6c1/1080p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Ю (RUTUBE 720P)" tvg-logo="" group-title="RUTUBE",Ю (RUTUBE 720P)
+https://river-m9-rtk-350.rtbcdn.ru/stream/genetta-313.m9.rutube.ru/vLxelRW1t1feF5oEn5JlPQ/1796093257/5c9327074e25ca86f3111d4085cbbb65/720p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FON MUSIC" tvg-logo="" group-title="МУЗЫКА",FON MUSIC
+https://river-m9-rtk-352.rtbcdn.ru/stream/genetta-407.ntv.rutube.ru/CMxDQzwYURd33FhvGJqyuQ/1796093875/5a294ae1ed12c44c7053301fb5fa9ba0/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="10 КАНАЛ" tvg-logo="" group-title="НОВОСТИ",10 КАНАЛ
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 11)
 https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?s=LNrBiZqTlgnbikNxV-9ulQ&e=2068506963&scheme=https
 #EXTINF:-1 tvg-id="" tvg-name="360" tvg-logo="" group-title="НОВОСТИ",360
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 11)
 https://bl.rutube.ru/livestream/d14fcf59cb7d07a26c48ebc8c6565f44/index.m3u8?s=quHaLjLTQiB3zaH-AlSQ5A&e=2068506962&scheme=https
+#EXTINF:-1 tvg-id="" tvg-name="ИЗВЕСТИЯ" tvg-logo="" group-title="НОВОСТИ",ИЗВЕСТИЯ
+https://river-m9-rtk-d3115.rtbcdn.ru/stream/genetta-408.ntv.rutube.ru/OtEjdJEdRsyaPuU16vO0iA/1796098043/3c47861a8b4b51639e41be092053b966/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="МИР 24" tvg-logo="" group-title="НОВОСТИ",МИР 24
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 11)
 https://stream8.cinerama.uz/blocked/index.m3u8
@@ -25,6 +72,10 @@ https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=bf
 #EXTINF:-1 tvg-id="" tvg-name="ОХОТНИК И РЫБОЛОВ" tvg-logo="" group-title="ПОЗНАВАТЕЛЬНЫЕ",ОХОТНИК И РЫБОЛОВ
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 11)
 https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=Kmb5U8Od5In6YypbGhahIg&e=2068506936&scheme=https
+#EXTINF:-1 tvg-id="piatnica" tvg-name="ПЯТНИЦА HD" tvg-logo="https://i.imgur.com/UfmlXxe.png" group-title="ПОЗНАВАТЕЛЬНЫЕ",ПЯТНИЦА HD
+https://river-m9-rtk-318.rtbcdn.ru/stream/genetta-410.ntv.rutube.ru/Lo6aT2YI-a3ESctLrnlYLQ/1796499677/9f87a9a0cecbe773be6fddcbd93585ac/1080p_stream.m3u8
+#EXTINF:-1 tvg-id="piatnica" tvg-name="ПЯТНИЦА HD (DIMONOVICH)" tvg-logo="https://i.imgur.com/UfmlXxe.png" group-title="ПОЗНАВАТЕЛЬНЫЕ",ПЯТНИЦА HD (DIMONOVICH)
+https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=nPlWbSIrKe_PFNFIDhiaUw&e=2095853941&scheme=https
 #EXTINF:-1 tvg-id="" tvg-name="DELUXE DANCE" tvg-logo="" group-title="РАЗВЛЕКАТЕЛЬНЫЕ",DELUXE DANCE
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 11)
 https://bl.rutube.ru/livestream/47fdffd6ab82bbab0a19039d7018839f/index.m3u8?s=5iVKech65NpuxgeUevT0Hg&e=2068506968&scheme=https
@@ -130,6 +181,17 @@ https://bl.rutube.ru/livestream/813dc0c5a944559e7e52b840d09a84f6/index.m3u8?s=fY
 #EXTINF:-1 tvg-id="" tvg-name="ТАВРИЯ" tvg-logo="" group-title="РЕГИОНАЛЬНЫЕ",ТАВРИЯ
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 11)
 https://bl.rutube.ru/livestream/c5a272dc23ad505667bc2b54f98a3241/index.m3u8?s=ACKUOrygMpQo8a-UWzSq5w&e=2068506943&scheme=https
+#EXTINF:-1 tvg-id="" tvg-name="МУЗСОЮЗ" tvg-logo="https://i.imgur.com/Puk1Bhx.png" group-title="РЕЛИГИЯ",МУЗСОЮЗ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 YaBrowser/26.11.0.0 Safari/537.36
+https://river-4-450.rtbcdn.ru/stream/genetta-318.m9.rutube.ru/olWqtPNfC3EguJZX4CYSIA/1796495634/d1dff14680d4c84e27908983375f7e89/1080p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="РАДОСТЬ МОЯ" tvg-logo="https://i.imgur.com/B5FA62o.png" group-title="РЕЛИГИЯ",РАДОСТЬ МОЯ
+https://river-m9-rtk-328.rtbcdn.ru/stream/genetta-406.ntv.rutube.ru/Uja_ybsN4s3kMs7jQm0kYA/1796495754/9ad2099eed71b4a0e577292c3bfd0708/576p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="СОЮЗ" tvg-logo="https://i.imgur.com/w3OewHc.png" group-title="РЕЛИГИЯ",СОЮЗ
+https://river-m9-rtk-318.rtbcdn.ru/stream/genetta-324.m9.rutube.ru/FCZspFw_nPFj24T-sHgYkA/1796494781/80b308e455f2aceb498e5dccd58ca050/1080p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="СПАС" tvg-logo="https://i.imgur.com/yY39nMg.png" group-title="РЕЛИГИЯ",СПАС
+https://river-m9-rtk-352.rtbcdn.ru/stream/genetta-326.m9.rutube.ru/brg6O5RM-NBOZa0HWm4jQA/1796497576/2bbfa9ebf9d79ade480d7281fcef1008/576p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="СПАС (DIMONOVICH)" tvg-logo="https://i.imgur.com/yY39nMg.png" group-title="РЕЛИГИЯ",СПАС (DIMONOVICH)
+https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=3mgqKnxAdU8cjI69jHvPQw&e=2095853992&scheme=https
 #EXTINF:-1 tvg-id="" tvg-name="ВОСТОК ТВ" tvg-logo="" group-title="РОССИЙСКИЕ",ВОСТОК ТВ
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 11)
 https://bl.rutube.ru/livestream/da7bcfc0c302a2f0a46f030c9ef8a02b/index.m3u8?s=xwRJRZoQeAKYsMQ9OdPeIA&e=2068506967&scheme=https
@@ -163,6 +225,8 @@ https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=LT
 #EXTINF:-1 tvg-id="" tvg-name="Ю" tvg-logo="" group-title="РОССИЙСКИЕ",Ю
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 11)
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?s=ypW_sLxBx1nKFR48-gn7hQ&e=2068506935&scheme=https
+#EXTINF:-1 tvg-id="" tvg-name="МАТЧ!" tvg-logo="" group-title="СПОРТ",МАТЧ!
+https://river-m9-rtk-353.rtbcdn.ru/stream/genetta-408.ntv.rutube.ru/90nwUCd5BoNgVNQvCmENaQ/1796085010/11bbbec75a2ceb8cf446ad16813c6eec/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS XTRA ESPAÑOL" tvg-logo="" group-title="СПОРТИВНЫЕ",BEIN SPORTS XTRA ESPAÑOL
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 11)
 https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=Sdy8lXNmJ0j9gYwwP_PG6A&e=2068506971&scheme=https
