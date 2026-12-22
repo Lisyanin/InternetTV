@@ -1017,6 +1017,10 @@ https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
 https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NNmjD9Z.png" group-title="Romaxa55",Zvezda Plus HD (1080p)
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
+#EXTINF:0 tvg-id="" tvg-name="МУЛЬТАШЕЧКИ" tvg-logo="" group-title="RUTUBE",ДЕТСКИЕ | МУЛЬТАШЕЧКИ
+https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=-_d4th7yEfmrtKRcPuGcMQ&e=2097719816&scheme=https
+#EXTINF:0 tvg-id="" tvg-name="МУЛЬТИМЕЙШН" tvg-logo="" group-title="RUTUBE",ДЕТСКИЕ | МУЛЬТИМЕЙШН
+https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=nsAeJZ4pMQoYt2_sVun4wg&e=2097719867&scheme=https
 #EXTINF:-1 tvg-id="12-omsk" tvg-name="12 КАНАЛ" tvg-logo="" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="WINK",12 КАНАЛ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_12CHANNEL/variant.m3u8
