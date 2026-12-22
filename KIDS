@@ -1,0 +1,50 @@
+#EXTM3U url-tvg="https://iptvx.one,http://epg.one,https://github.com,https://b-cdn.net"
+
+#EXTINF:-1 tvg-id="" tvg-name="КАРУСЕЛЬ" tvg-logo="https://iptvx.one/picons/karusel.png" group-title="ДЕТСКИЕ",ДЕТСКИЕ | КАРУСЕЛЬ
+http://tv.ttk.mx:9007
+#EXTINF:-1 tvg-id="" tvg-name="КАРУСЕЛЬ" tvg-logo="" group-title="ДЕТСКИЕ",ДЕТСКИЕ | КАРУСЕЛЬ
+https://flussonic.mkpnet.ru/tv-132f51b35b47b897/video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="КАРУСЕЛЬ INT." tvg-logo="https://iptvx.one/picons/karusel.png" group-title="ДЕТСКИЕ",ДЕТСКИЕ | КАРУСЕЛЬ INT.
+https://streaming.thestream.cyou/live/232-req_offset_28000000-req_window_0-1k_v5.m3u8
+#EXTINF:-1 tvg-id="mama" tvg-name="МАМА" tvg-logo="" group-title="ДЕТСКИЕ",ДЕТСКИЕ | МАМА
+http://tv.ttk.mx:9055
+#EXTINF:0 tvg-id="" tvg-name="МУЛЬТ" tvg-logo="" group-title="ДЕТСКИЕ",ДЕТСКИЕ | МУЛЬТ
+http://tv.ttk.mx:9054
+#EXTINF:0 tvg-id="" tvg-name="МУЛЬТ" tvg-logo="" group-title="ДЕТСКИЕ",ДЕТСКИЕ | МУЛЬТ
+http://mfe02.cliptv.az/dash/Mult_SDkye43.ism/playlist.mpd
+#EXTINF:-1 tvg-id="" tvg-name="МУЛЬТ" tvg-logo="" group-title="ДЕТСКИЕ" audio-track="rus",ДЕТСКИЕ | МУЛЬТ
+http://85.117.61.97:8000/play/a01r/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="МУЛЬТ" tvg-logo="" group-title="ДЕТСКИЕ",ДЕТСКИЕ | МУЛЬТ
+https://flussonic.mkpnet.ru/tv-c8b065a591077c26/video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="МУЛЬТ HD" tvg-logo="../Channel/logo/Мульт HD.png" group-title="ДЕТСКИЕ",ДЕТСКИЕ | МУЛЬТ HD
+http://tv.ttk.mx:9086
+#EXTINF:-1 tvg-id="" tvg-name="МУЛЬТИЛАНДИЯ" tvg-logo="" group-title="ДЕТСКИЕ" audio-track="rus",ДЕТСКИЕ | МУЛЬТИЛАНДИЯ
+http://flussonic.mkpnet.ru/tv-89530153f25733fe/video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="МУЛЬТИЛАНДИЯ" tvg-logo="" group-title="ДЕТСКИЕ",ДЕТСКИЕ | МУЛЬТИЛАНДИЯ
+https://flussonic.mkpnet.ru/tv-89530153f25733fe/video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="МУЛЬТИМАНИЯ" tvg-logo="" group-title="ДЕТСКИЕ" audio-track="rus",ДЕТСКИЕ | МУЛЬТИМАНИЯ
+https://venera.movify.tv/Multimania_16_9/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="МУЛЬТИМУЗЫКА" tvg-logo="../Channel/logo/Мультимузыка.png" group-title="ДЕТСКИЕ",ДЕТСКИЕ | МУЛЬТИМУЗЫКА
+http://tv.ttk.mx:9045
+#EXTINF:-1 tvg-id="" tvg-name="О!" tvg-logo="../Channel/logo/О!.png" group-title="ДЕТСКИЕ",ДЕТСКИЕ | О!
+http://tv.ttk.mx:9092
+#EXTINF:-1 tvg-id="no_epg_music" tvg-name="РАДИО KIDS FM" tvg-logo="https://radiokids.fm/wp-content/themes/sanfirst/images/logo.png" group-title="ДЕТСКИЕ",ДЕТСКИЕ | РАДИО KIDS FM
+https://188-127-240-35.sslip.io/hls/720p/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="РАДОСТЬ МОЯ" tvg-logo="https://epg.openboxfan.com/picon/радостьмоя.png" group-title="ДЕТСКИЕ",ДЕТСКИЕ | РАДОСТЬ МОЯ
+http://radm.mediacdn.ru/cdn/radost/playlist.m3u8
+#EXTINF:-1 tvg-id="radost-moya" tvg-name="РАДОСТЬ МОЯ (WSVGA)" tvg-logo="https://epgx.site/p/radost-moya.png" group-title="ДЕТСКИЕ",ДЕТСКИЕ | РАДОСТЬ МОЯ
+http://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
+#EXTINF:-1 tvg-id="smaylik-tv" tvg-name="СМАЙЛ ТВ (HD READY)" tvg-logo="https://epgx.site/p/smaylik-tv.png" group-title="ДЕТСКИЕ",ДЕТСКИЕ | СМАЙЛ ТВ
+https://5d23269b3ec0c.streamlock.net/WEB_Smilik/Smilik.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Solnce.ru" tvg-name="СОЛНЦЕ" tvg-logo="" group-title="ДЕТСКИЕ",ДЕТСКИЕ | СОЛНЦЕ
+http://tv.mediacdn.ru/live/solntse/playlist.m3u8
+#EXTINF:-1 tvg-id="solnce" tvg-name="СОЛНЦЕ" tvg-logo="https://iptvx.one/picons/solnce.png" group-title="ДЕТСКИЕ",ДЕТСКИЕ | СОЛНЦЕ
+http://tv.mediacdn.ru/live/solntse/playlist_3000k.m3u8
+#EXTINF:0 tvg-id="" tvg-name="СОЛНЦЕ" tvg-logo="" group-title="ДЕТСКИЕ",ДЕТСКИЕ | СОЛНЦЕ
+https://bl.rutube.ru/livestream/2dba20a8405e57935827cb5721c2b759/index.m3u8?s=JM_f_dxAUgPBcBIddh9cLQ&e=2097723015&scheme=https
+#EXTINF:-1 tvg-id="" tvg-name="СОЛНЦЕ" tvg-logo="" group-title="ДЕТСКИЕ",ДЕТСКИЕ | СОЛНЦЕ
+https://flussonic.mkpnet.ru/tv-ac43800065b9b1b7/video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="СОЛНЦЕ (WSVGA)" tvg-logo="https://iptvx.one/picons/solnce.png" group-title="ДЕТСКИЕ",ДЕТСКИЕ | СОЛНЦЕ
+https://tv.mediacdn.ru/live/solntse/playlist_3000k.m3u8
+#EXTINF:-1 tvg-id="Tamyr.ru" tvg-name="ТАМЫР (УФА)" tvg-logo="https://i.imgur.com/Ia3acCB.png" group-title="ДЕТСКИЕ",ДЕТСКИЕ | ТАМЫР (УФА)
+https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
