@@ -955,28 +955,6 @@ https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8
 https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/skoraya_pom_llive.jpg" group-title="Romaxa55",Skoraya pomoshch (1080p)
 https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/1hsNeTa.png" group-title="Romaxa55",Smotrim 100% Detskoe (1080p)
-https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/dB3cJzO.png" group-title="Romaxa55",Smotrim 100% Fakty (1080p)
-https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/126/56.jpg" group-title="Romaxa55",Smotrim 100% Gorkogo (1080p)
-https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/263/96.jpg" group-title="Romaxa55",Smotrim 100% k 1 (1080p)
-https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/aASNpKq.png" group-title="Romaxa55",Smotrim 100% Klassika (1080p)
-https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4EFh0nu.png" group-title="Romaxa55",Smotrim 100% Lyubov (1080p)
-https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/UY3fjYU.png" group-title="Romaxa55",Smotrim 100% Muzhskoe (1080p)
-https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/NEcqFse.png" group-title="Romaxa55",Smotrim 100% Prazdnik (1080p)
-https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/157/380/60.jpg" group-title="Romaxa55",Smotrim 100% Serial (1080p)
-https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/431/82.jpg" group-title="Romaxa55",Smotrim 100% Talk-show (1080p)
-https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-st3.smotrim.ru/vh/pictures/svg/444/241/8.svg" group-title="Romaxa55",Smotrim Chestnyy Detektiv (1080p)
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="Romaxa55",Sportivnyy (1080p)
 https://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WsPlKJJ.png" group-title="Romaxa55",Strana FM (720p)
@@ -1298,6 +1276,46 @@ https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?s=UQ
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?s=ypW_sLxBx1nKFR48-gn7hQ&e=2068506935&scheme=https
 #EXTINF:-1 tvg-id="" tvg-name="Ю (RUTUBE 720P)" tvg-logo="" group-title="RUTUBE",Ю (RUTUBE 720P)
 https://river-m9-rtk-350.rtbcdn.ru/stream/genetta-313.m9.rutube.ru/vLxelRW1t1feF5oEn5JlPQ/1796093257/5c9327074e25ca86f3111d4085cbbb65/720p_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/126/56.jpg" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% ГОРЬКОГО
+https://stream.smotrim.ru/hls/fasttv07/playlist_1.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Gorkogo.ru" tvg-name="" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/126/56.jpg" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% ГОРЬКОГО
+https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/1hsNeTa.png" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% ДЕТСКОЕ
+https://stream.smotrim.ru/hls3/fasttv05/playlist_1.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Detskoe.ru" tvg-name="" tvg-logo="https://i.imgur.com/1hsNeTa.png" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% ДЕТСКОЕ
+https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
+#EXTINF:-1 tvg-id="Smotrim100k1.ru" tvg-name="" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/263/96.jpg" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% К ОДНОМУ
+https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/263/96.jpg" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% К ОДНОМУ
+https://stream.smotrim.ru/hls3/fasttv08/playlist_1.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/aASNpKq.png" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% КЛАССИКА
+https://stream.smotrim.ru/hls3/fasttv03/playlist_1.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Klassika.ru" tvg-name="" tvg-logo="https://i.imgur.com/aASNpKq.png" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% КЛАССИКА
+https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/4EFh0nu.png" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% ЛЮБОВЬ
+https://stream.smotrim.ru/hls3/fasttv01/playlist_1.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Lyubov.ru" tvg-name="" tvg-logo="https://i.imgur.com/4EFh0nu.png" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% ЛЮБОВЬ
+https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/UY3fjYU.png" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% МУЖСКОЕ
+https://stream.smotrim.ru/hls3/fasttv02/playlist_1.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Muzhskoe.ru" tvg-name="" tvg-logo="https://i.imgur.com/UY3fjYU.png" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% МУЖСКОЕ
+https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/NEcqFse.png" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% ПРАЗДНИК
+https://stream.smotrim.ru/hls3/fasttv04/playlist_1.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Prazdnik.ru" tvg-name="" tvg-logo="https://i.imgur.com/NEcqFse.png" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% ПРАЗДНИК
+https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Serial.ru" tvg-name="" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/157/380/60.jpg" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% СЕРИАЛ
+https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% ТОК-ШОУ
+https://stream.smotrim.ru/hls3/fasttv09/playlist_1.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Talkshow.ru" tvg-name="" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/431/82.jpg" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% ТОК-ШОУ
+https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/dB3cJzO.png" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% ФАКТЫ
+https://stream.smotrim.ru/hls3/fasttv06/playlist_1.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Fakty.ru" tvg-name="" tvg-logo="https://i.imgur.com/dB3cJzO.png" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | 100% ФАКТЫ
+https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
+#EXTINF:-1 tvg-id="SmotrimChestnyyDetektiv.ru" tvg-name="" tvg-logo="https://cdn-st3.smotrim.ru/vh/pictures/svg/444/241/8.svg" tvg-shift="" group-title="SMOTRIM",СМОТРИМ | ЧЕСТНЫЙ ДЕТЕКТИВ
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="12-omsk" tvg-name="12 КАНАЛ" tvg-logo="" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="WINK",12 КАНАЛ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_12CHANNEL/variant.m3u8
