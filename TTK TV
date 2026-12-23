@@ -1,0 +1,334 @@
+#EXTM3U url-tvg="http://www.teleguide.info/download/new3/jtv.zip,https://iptvx.one,http://epg.one,https://github.com,https://epgx.net,https://b-cdn.net" deinterlace=1  tvg-logo="http://46.151.151.245/logo/%name%.png"
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/2x2.png" group-title="TAVRIDATELEKOM" tvg-shift="",2X2
+http://tv.ttk.mx:9099
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/8 канал Беларусь.png" group-title="TAVRIDATELEKOM" tvg-shift="",8 КАНАЛ
+http://tv.ttk.mx:9134
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2026/05/homex100.png" group-title="TAVRIDATELEKOM" tvg-shift="",HOME 4K
+http://46.151.151.250:9197
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Беларусь 24.png" group-title="TAVRIDATELEKOM" tvg-shift="",БЕЛАРУСЬ 24
+http://tv.ttk.mx:9090
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Время.png" group-title="TAVRIDATELEKOM" tvg-shift="",ВРЕМЯ
+http://tv.ttk.mx:9080
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Ani.png" group-title="TAVRIDATELEKOM" tvg-shift="",ДЕТСКИЕ | ANI
+http://tv.ttk.mx:9049
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",ДЕТСКИЕ | CARTOON CLASSICS
+http://tv.ttk.mx:9189
+#EXTINF:-1 tvg-id="da-vinci" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/изображение_viber_2021-12-17_18-19-05-895.png" group-title="TAVRIDATELEKOM" tvg-shift="",ДЕТСКИЕ | VIASAT DA VINCI
+http://tv.ttk.mx:9188
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Уникум.png" group-title="TAVRIDATELEKOM" tvg-shift="",ДЕТСКИЕ | ДЕТСКИЙ
+http://tv.ttk.mx:9026
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Детский мир.png" group-title="TAVRIDATELEKOM" tvg-shift="",ДЕТСКИЕ | ДЕТСКИЙ МИР
+http://tv.ttk.mx:9063
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",ДЕТСКИЕ | МУЛЬТ
+http://tv.ttk.mx:9054
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Мульт HD.png" group-title="TAVRIDATELEKOM" tvg-shift="",ДЕТСКИЕ | МУЛЬТ HD
+http://tv.ttk.mx:9086
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Мультимузыка.png" group-title="TAVRIDATELEKOM" tvg-shift="",ДЕТСКИЕ | МУЛЬТИМУЗЫКА
+http://tv.ttk.mx:9045
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Супер.png" group-title="TAVRIDATELEKOM" tvg-shift="",ДЕТСКИЕ | СУПЕРГЕРОИ
+http://tv.ttk.mx:9194
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Дума ТВ.png" group-title="TAVRIDATELEKOM" tvg-shift="",ДУМА ТВ
+http://tv.ttk.mx:9190
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Калейдоскоп ТВ.png" group-title="TAVRIDATELEKOM" tvg-shift="",КАЛЕЙДОСКОП ТВ
+http://tv.ttk.mx:9076
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Amedia Hit.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | AMEDIA 1
+http://tv.ttk.mx:9155
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Amedia Hit.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | AMEDIA 2 HD
+http://tv.ttk.mx:9156
+#EXTINF:-1 tvg-id="cinema-ru" tvg-name="" tvg-logo="../Channel/logo/Cinema.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | CINEMA
+http://tv.ttk.mx:9053
+#EXTINF:-1 tvg-id="tvxxi" tvg-name="" tvg-logo="../Channel/logo/TV XXI.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | TV21
+http://tv.ttk.mx:9067
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | TV1000
+http://tv.ttk.mx:9181
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | TV1000 ACTION
+http://tv.ttk.mx:9182
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | VIJU TV1000 РУССКОЕ
+http://tv.ttk.mx:9183
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Русский бестселлер.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | БЕСТСЕЛЛЕР
+http://tv.ttk.mx:9043
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Дом кино.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | ДОМ КИНО
+http://tv.ttk.mx:9079
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Дом кино премиум HD.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | ДОМ КИНО ПРЕМИУМ HD
+http://tv.ttk.mx:9084
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | ЕВРОКИНО
+http://tv.ttk.mx:9030
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Иллюзион+.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | ИЛЛЮЗИОН+
+http://tv.ttk.mx:9028
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Кино ТВ.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | КИНО ТВ
+http://tv.ttk.mx:9046
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Кино ТВ HD.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | КИНО ТВ HD
+http://tv.ttk.mx:9113
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | КИНОМИКС
+http://tv.ttk.mx:9199
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Кинопоказ HD.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | КИНОПОКАЗ
+http://tv.ttk.mx:9150
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | КИНОПРЕМЬЕРА HD
+http://tv.ttk.mx:9162
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | КИНОСВИДАНИЕ
+http://tv.ttk.mx:9164
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | КИНОСЕМЬЯ
+http://tv.ttk.mx:9161
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Киноужас.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | КИНОУЖАС
+http://tv.ttk.mx:9193
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | КИНОХИТ
+http://tv.ttk.mx:9163
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Комедия.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | КОМЕДИЯ ТВ
+http://tv.ttk.mx:9050
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Мосфильм. Золотая коллекция.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | МОСФИЛЬМ. ЗОЛОТАЯ КОЛЛЕКЦИЯ
+http://tv.ttk.mx:9169
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | МУЖСКОЕ КИНО HD
+http://tv.ttk.mx:9165
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/НСТ.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | НСТ
+http://tv.ttk.mx:9057
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/НТВ Хит.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | НТВ ХИТ
+http://tv.ttk.mx:9173
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Победа_.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | ПОБЕДА
+http://tv.ttk.mx:9149
+#EXTINF:-1 tvg-id="retro-tv" tvg-name="" tvg-logo="https://epg.openboxfan.com/picon/ретротв.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | РЕТРО ТВ
+http://tv.ttk.mx:9032
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | РУССКИЙ ДЕТЕКТИВ
+http://tv.ttk.mx:9051
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Русский иллюзион.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | РУССКИЙ ИЛЛЮЗИОН
+http://tv.ttk.mx:9027
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | РУССКИЙ РОМАН
+http://tv.ttk.mx:9042
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/29-1.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | ТЕАТР
+http://tv.ttk.mx:9061
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Телекафе.png" group-title="TAVRIDATELEKOM" tvg-shift="",КИНО И СЕРИАЛЫ | ТЕЛЕКАФЕ
+http://tv.ttk.mx:9081
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Красная линия.png" group-title="TAVRIDATELEKOM" tvg-shift="",КРАСНАЯ ЛИНИЯ
+http://tv.ttk.mx:9102
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/ЛДПР ТВ.png" group-title="TAVRIDATELEKOM" tvg-shift="",ЛДПР ТВ
+http://tv.ttk.mx:9101
+#EXTINF:-1 tvg-id="mama" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",МАМА
+http://tv.ttk.mx:9055
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Мир 24.png" group-title="TAVRIDATELEKOM" tvg-shift="",МИР 24
+http://tv.ttk.mx:9025
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Москва 24.png" group-title="TAVRIDATELEKOM" tvg-shift="",МОСКВА 24
+http://tv.ttk.mx:9097
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Москва 24.png" group-title="TAVRIDATELEKOM" tvg-shift="",МОСКВА ДОВЕРИЕ
+http://tv.ttk.mx:9091
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Моя планета.png" group-title="TAVRIDATELEKOM" tvg-shift="",МОЯ ПЛАНЕТА
+http://tv.ttk.mx:9040
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Моя планета.png" group-title="TAVRIDATELEKOM" tvg-shift="",МОЯ ПЛАНЕТА HD
+http://tv.ttk.mx:9087
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/RU.TV HD.png" group-title="TAVRIDATELEKOM" tvg-shift="",МУЗЫКА | RU.TV
+http://tv.ttk.mx:9089
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Восток ТВ.png" group-title="TAVRIDATELEKOM" tvg-shift="",МУЗЫКА | ВОСТОК ТВ
+http://tv.ttk.mx:9064
+#EXTINF:-1 tvg-id="muzyka-pervogo" tvg-name="" tvg-logo="../Channel/logo/Музыка первого.png" group-title="TAVRIDATELEKOM" tvg-shift="",МУЗЫКА | МУЗЫКА ПЕРВОГО
+http://tv.ttk.mx:9078
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/75.png" group-title="TAVRIDATELEKOM" tvg-shift="",МУЗЫКА | О!2
+http://tv.ttk.mx:9059
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/ТНТ Music.png" group-title="TAVRIDATELEKOM" tvg-shift="",МУЗЫКА | ТНТ MUSIC
+http://tv.ttk.mx:9023
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Шансон ТВ.png" group-title="TAVRIDATELEKOM" tvg-shift="",МУЗЫКА | ШАНСОН ТВ
+http://tv.ttk.mx:9062
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",НАНО ТВ
+http://tv.ttk.mx:9138
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/360.png" group-title="TAVRIDATELEKOM" tvg-shift="",НОВОСТИ | 360RU
+http://tv.ttk.mx:9088
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/7 TV.png" group-title="TAVRIDATELEKOM" tvg-shift="",НОВОСТИ | IZ (ИЗВЕСТИЯ)
+http://tv.ttk.mx:9172
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/RT HD.png" group-title="TAVRIDATELEKOM" tvg-shift="",НОВОСТИ | RT DOC
+http://tv.ttk.mx:9100
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",НОВОСТИ | RUSSIA TODAY
+http://tv.ttk.mx:9130
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/О!.png" group-title="TAVRIDATELEKOM" tvg-shift="",О!
+http://tv.ttk.mx:9092
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Открытый мир.png" group-title="TAVRIDATELEKOM" tvg-shift="",ОТКРЫТЫЙ МИР
+http://tv.ttk.mx:9191
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Первый Крымский.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПЕРВЫЙ КРЫМСКИЙ
+http://tv.ttk.mx:9020
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/360.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОДМОСКОВЬЕ 360
+http://tv.ttk.mx:9052
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Поехали!.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЕХАЛИ!
+http://tv.ttk.mx:9082
+#EXTINF:-1 tvg-id="galaxy-tv" tvg-name="" tvg-logo="../Channel/logo/Galaxy.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | GALAXY
+http://tv.ttk.mx:9071
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Авто 24.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | АВТО 24
+http://tv.ttk.mx:9031
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Бобёр.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | БОБЁР
+http://tv.ttk.mx:9077
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Большая Азия.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | БОЛЬШАЯ АЗИЯ
+http://tv.ttk.mx:9146
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Вместе-РФ.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | ВМЕСТЕ!РФ
+http://tv.ttk.mx:9103
+#EXTINF:-1 tvg-id="voprosy-i-otvety" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | ВОПРОСЫ И ОТВЕТЫ
+http://tv.ttk.mx:9038
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2026/05/turistx100.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | ГЛАЗАМИ ТУРИСТА 4K
+http://46.151.151.250:9120
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2026/05/turistx100.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | ГЛАЗАМИ ТУРИСТА HD
+http://46.151.151.250:9117
+#EXTINF:-1 tvg-id="doktor" tvg-name="" tvg-logo="../Channel/logo/Доктор.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | ДОКТОР
+http://tv.ttk.mx:9058
+#EXTINF:-1 tvg-id="domashnie-zhivotnye" tvg-name="" tvg-logo="../Channel/logo/Домашний-ТВК6.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | ДОМАШНИЕ ЖИВОТНЫЕ
+http://tv.ttk.mx:9035
+#EXTINF:-1 tvg-id="drive" tvg-name="" tvg-logo="https://iptvx.one/picons/drive.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | ДРАЙВ
+http://tv.ttk.mx:9039
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Живая планета.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | ЖИВАЯ ПЛАНЕТА
+http://tv.ttk.mx:9047
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Живая природа.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | ЖИВАЯ ПРИРОДА HD
+http://tv.ttk.mx:9066
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2026/05/activex100.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | ЖИВИ АКТИВНО HD
+http://46.151.151.250:9060
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Загородная жизнь.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | ЗАГОРОДНАЯ ЖИЗНЬ
+http://tv.ttk.mx:9157
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Звезда.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | ЗВЕЗДА ПЛЮС
+http://tv.ttk.mx:9192
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Здоровое ТВ.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | ЗДОРОВОЕ ТВ
+http://tv.ttk.mx:9036
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Зоо ТВ.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | ЗООПАРК
+http://tv.ttk.mx:9029
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/История.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | ИСТОРИЯ
+http://tv.ttk.mx:9048
+#EXTINF:-1 tvg-id="nauka-20" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | НАУКА 2.0 HD
+http://tv.ttk.mx:9041
+#EXTINF:-1 tvg-id="oxota-i-rybalka" tvg-name="" tvg-logo="../Channel/logo/Охота и Рыбалка.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | ОХОТА И РЫБАЛКА
+http://tv.ttk.mx:9034
+#EXTINF:-1 tvg-id="psixologia-21" tvg-name="" tvg-logo="../Channel/logo/Психология.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | ПСИХОЛОГИЯ 21
+http://tv.ttk.mx:9033
+#EXTINF:-1 tvg-id="texno-24" tvg-name="" tvg-logo="../Channel/logo/Техно 24.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | ТЕХНО 24
+http://tv.ttk.mx:9056
+#EXTINF:-1 tvg-id="usadba" tvg-name="" tvg-logo="../Channel/logo/Усадьба.png" group-title="TAVRIDATELEKOM" tvg-shift="",ПОЗНАВАТЕЛЬНЫЕ | УСАДЬБА
+http://tv.ttk.mx:9037
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/117.png" group-title="TAVRIDATELEKOM" tvg-shift="",РАТНИК
+http://tv.ttk.mx:9106
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/РБК.png" group-title="TAVRIDATELEKOM" tvg-shift="",РБК
+http://tv.ttk.mx:9096
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Центральное телевидение.png" group-title="TAVRIDATELEKOM" tvg-shift="",РЕГИОНАЛЬНЫЕ | 555 (АЛУШТА)
+http://tv.ttk.mx:9148
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/евпатория-300x284.png" group-title="TAVRIDATELEKOM" tvg-shift="",РЕГИОНАЛЬНЫЕ | ЕВПАТОРИЯ 24
+http://tv.ttk.mx:9177
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/21.png" group-title="TAVRIDATELEKOM" tvg-shift="",РЕГИОНАЛЬНЫЕ | КРЫМ 24
+http://tv.ttk.mx:9024
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Крым 24.png" group-title="TAVRIDATELEKOM" tvg-shift="",РЕГИОНАЛЬНЫЕ | КРЫМ 24 HD
+https://tavrida-telecom.ru/wp-content/uploads/2025/02/21.png
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2026/04/крым.png" group-title="TAVRIDATELEKOM" tvg-shift="",РЕГИОНАЛЬНЫЕ | КРЫМ ГОСТЕПРИИМНЫЙ
+http://tv.ttk.mx:9204
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/легендарный.png" group-title="TAVRIDATELEKOM" tvg-shift="",РЕГИОНАЛЬНЫЕ | ЛЕГЕНДАРНЫЙ 24
+http://tv.ttk.mx:9179
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Миллет.png" group-title="TAVRIDATELEKOM" tvg-shift="",РЕГИОНАЛЬНЫЕ | МИЛЛЕТ
+http://tv.ttk.mx:9021
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/симф.png" group-title="TAVRIDATELEKOM" tvg-shift="",РЕГИОНАЛЬНЫЕ | СИМФЕРОПОЛЬ 24
+http://tv.ttk.mx:9180
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/твч.png" group-title="TAVRIDATELEKOM" tvg-shift="",РЕГИОНАЛЬНЫЕ | ТВ ЧЕРНОМОРСКОЕ
+http://tv.ttk.mx:9175
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Русский роман.png" group-title="TAVRIDATELEKOM" tvg-shift="",РОМАН HD
+http://tv.ttk.mx:9085
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Сарафан.png" group-title="TAVRIDATELEKOM" tvg-shift="",САРАФАН
+http://tv.ttk.mx:9044
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Союз.png" group-title="TAVRIDATELEKOM" tvg-shift="",СОЮЗ
+http://tv.ttk.mx:9142
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/БелРос.png" group-title="TAVRIDATELEKOM" tvg-shift="",СОЮЗНЫЙ
+http://tv.ttk.mx:9139
+#EXTINF:-1 tvg-id="m1global" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/мма100х100-1.png" group-title="TAVRIDATELEKOM" tvg-shift="",СПОРТ | MMA-TV
+http://tv.ttk.mx:9196
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",СПОРТ | SPORT!+ АРЕНА
+http://tv.ttk.mx:9153
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",СПОРТ | SPORT!+ БОЕЦ
+http://tv.ttk.mx:9107
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",СПОРТ | SPORT!+ ИГРА
+http://tv.ttk.mx:9152
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/79-1.png" group-title="TAVRIDATELEKOM" tvg-shift="",СПОРТ | SPORT!+ СТРАНА
+http://tv.ttk.mx:9154
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/119.png" group-title="TAVRIDATELEKOM" tvg-shift="",СПОРТ | SPORT!+ ФУТБОЛ 1
+http://tv.ttk.mx:9108
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/119.png" group-title="TAVRIDATELEKOM" tvg-shift="",СПОРТ | SPORT!+ ФУТБОЛ 1 HD
+http://tv.ttk.mx:9114
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/120.png" group-title="TAVRIDATELEKOM" tvg-shift="",СПОРТ | SPORT!+ ФУТБОЛ 2 HD
+http://tv.ttk.mx:9111
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/121.png" group-title="TAVRIDATELEKOM" tvg-shift="",СПОРТ | SPORT!+ ФУТБОЛ 3
+http://tv.ttk.mx:9112
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/121.png" group-title="TAVRIDATELEKOM" tvg-shift="",СПОРТ | SPORT!+ ФУТБОЛ 3 HD
+http://tv.ttk.mx:9116
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",СПОРТ | VIJU+ SPORT
+http://tv.ttk.mx:9187
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/81.png" group-title="TAVRIDATELEKOM" tvg-shift="",СПОРТ | МАТЧ ПРЕМЬЕР
+http://tv.ttk.mx:10000
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/120.png" group-title="TAVRIDATELEKOM" tvg-shift="",СПОРТ | МАТЧ ФУТБОЛ2 HD
+http://tv.ttk.mx:9115
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Футбол.png" group-title="TAVRIDATELEKOM" tvg-shift="",СПОРТ | ФУТБОЛ
+http://tv.ttk.mx:9065
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/СТС Love.png" group-title="TAVRIDATELEKOM" tvg-shift="",СТС LOVE
+http://tv.ttk.mx:9104
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Суббота!.png" group-title="TAVRIDATELEKOM" tvg-shift="",СУББОТА
+http://tv.ttk.mx:9105
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2026/05/sumikox100.png" group-title="TAVRIDATELEKOM" tvg-shift="",СУМИКО HD
+http://46.151.151.250:9133
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/22.png" group-title="TAVRIDATELEKOM" tvg-shift="",ТЕЛЕМАГАЗИНЫ | SHOPPINGLIVE
+http://tv.ttk.mx:9132
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/ТНТ4.png" group-title="TAVRIDATELEKOM" tvg-shift="",ТНТ4
+http://tv.ttk.mx:9098
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Точка отрыва.png" group-title="TAVRIDATELEKOM" tvg-shift="",ТОЧКА ОТРЫВА
+http://tv.ttk.mx:9151
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Точка ТВ.png" group-title="TAVRIDATELEKOM" tvg-shift="",ТОЧКА ТВ
+http://tv.ttk.mx:9073
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Домашний.png" group-title="TAVRIDATELEKOM" tvg-shift="" epgid="!1051",ФЕДЕРАЛЬНЫЕ | ДОМАШНИЙ
+http://tv.ttk.mx:9013
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Звезда.png" group-title="TAVRIDATELEKOM" tvg-shift="",ФЕДЕРАЛЬНЫЕ | ЗВЕЗДА
+http://tv.ttk.mx:9016
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Карусель.png" group-title="TAVRIDATELEKOM" tvg-shift="" epgid="!1162",ФЕДЕРАЛЬНЫЕ | КАРУСЕЛЬ
+http://tv.ttk.mx:9007
+#EXTINF:-1 tvg-id="!2060" tvg-name="" tvg-logo="../Channel/logo/Матч ТВ HD.png" group-title="TAVRIDATELEKOM" tvg-shift="" epgid="!2060",ФЕДЕРАЛЬНЫЕ | МАТЧ HD
+http://tv.ttk.mx:9094
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Матч ТВ HD.png" group-title="TAVRIDATELEKOM" tvg-shift="" epgid="!2060",ФЕДЕРАЛЬНЫЕ | МАТЧ ТВ
+http://tv.ttk.mx:9002
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Мир.png" group-title="TAVRIDATELEKOM" tvg-shift="" epgid="!717",ФЕДЕРАЛЬНЫЕ | МИР
+http://tv.ttk.mx:9017
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Конный мир HD.png" group-title="TAVRIDATELEKOM" tvg-shift="",ФЕДЕРАЛЬНЫЕ | МИР HD
+http://tv.ttk.mx:9140
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Муз ТВ.png" group-title="TAVRIDATELEKOM" tvg-shift="",ФЕДЕРАЛЬНЫЕ | МУЗТВ
+http://tv.ttk.mx:9019
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/НТВ.png" group-title="TAVRIDATELEKOM" tvg-shift="",ФЕДЕРАЛЬНЫЕ | НТВ
+http://tv.ttk.mx:9003
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/НТВ HD.png" group-title="TAVRIDATELEKOM" tvg-shift="",ФЕДЕРАЛЬНЫЕ | НТВ HD
+http://tv.ttk.mx:9127
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/ОТР.png" group-title="TAVRIDATELEKOM" tvg-shift="" epgid="!1670",ФЕДЕРАЛЬНЫЕ | ОТР
+http://tv.ttk.mx:9008
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Первый канал.png" group-title="TAVRIDATELEKOM" tvg-shift="",ФЕДЕРАЛЬНЫЕ | ПЕРВЫЙ КАНАЛ
+http://tv.ttk.mx:9000
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Первый канал.png" group-title="TAVRIDATELEKOM" tvg-shift="",ФЕДЕРАЛЬНЫЕ | ПЕРВЫЙ КАНАЛ HD
+http://tv.ttk.mx:9093
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Пятница!.png" group-title="TAVRIDATELEKOM" tvg-shift="" epgid="!1671",ФЕДЕРАЛЬНЫЕ | ПЯТНИЦА
+http://tv.ttk.mx:9015
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="" epgid="!963",ФЕДЕРАЛЬНЫЕ | ПЯТЫЙ КАНАЛ
+http://tv.ttk.mx:9004
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="" epgid="!1158",ФЕДЕРАЛЬНЫЕ | РЕН ТВ
+http://tv.ttk.mx:9010
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Россия 1.png" group-title="TAVRIDATELEKOM" tvg-shift="",ФЕДЕРАЛЬНЫЕ | РОССИЯ 1
+http://tv.ttk.mx:9001
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Россия 1 HD.png" group-title="TAVRIDATELEKOM" tvg-shift="",ФЕДЕРАЛЬНЫЕ | РОССИЯ 1 HD
+http://tv.ttk.mx:9075
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Россия 24.png" group-title="TAVRIDATELEKOM" tvg-shift="",ФЕДЕРАЛЬНЫЕ | РОССИЯ 24
+http://tv.ttk.mx:9006
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Россия К.png" group-title="TAVRIDATELEKOM" tvg-shift="" epgid="!1139",ФЕДЕРАЛЬНЫЕ | РОССИЯ К
+http://tv.ttk.mx:9005
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Спас.png" group-title="TAVRIDATELEKOM" tvg-shift="",ФЕДЕРАЛЬНЫЕ | СПАС
+http://tv.ttk.mx:9011
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/СТС.png" group-title="TAVRIDATELEKOM" tvg-shift="" epgid="!1112",ФЕДЕРАЛЬНЫЕ | СТС
+http://tv.ttk.mx:9012
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="" epgid="!1383",ФЕДЕРАЛЬНЫЕ | ТВ3
+http://tv.ttk.mx:9014
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/ТВЦ.png" group-title="TAVRIDATELEKOM" tvg-shift="" epgid="!1389",ФЕДЕРАЛЬНЫЕ | ТВЦ
+http://tv.ttk.mx:9009
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/ТНТ.png" group-title="TAVRIDATELEKOM" tvg-shift="",ФЕДЕРАЛЬНЫЕ | ТНТ
+http://tv.ttk.mx:9018
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/ТНТ HD.png" group-title="TAVRIDATELEKOM" tvg-shift="",ФЕДЕРАЛЬНЫЕ | ТНТ HD
+http://tv.ttk.mx:9128
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",ХОББИ|НОВОСТИ | VIASAT EXPLORE
+http://tv.ttk.mx:9184
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",ХОББИ|НОВОСТИ | VIASAT HISTORY
+http://tv.ttk.mx:9185
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",ХОББИ|НОВОСТИ | VIASAT NATURE
+http://tv.ttk.mx:9186
+#EXTINF:-1 tvg-id="nostalgia" tvg-name="" tvg-logo="../Channel/logo/Ностальгия.png" group-title="TAVRIDATELEKOM" tvg-shift="",ХОББИ|НОВОСТИ | НОСТАЛЬГИЯ
+http://tv.ttk.mx:9195
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Че.png" group-title="TAVRIDATELEKOM" tvg-shift="",ЧЕ
+http://tv.ttk.mx:9141
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="../Channel/logo/Русский Экстрим.png" group-title="TAVRIDATELEKOM" tvg-shift="",ЭКСТРИМ
+http://tv.ttk.mx:9095
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TAVRIDATELEKOM" tvg-shift="",Ю
+http://tv.ttk.mx:9072
