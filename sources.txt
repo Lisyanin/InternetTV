@@ -1,3 +1,5 @@
 # Внешние плейлисты (локальные файлы BELARUS, CHINA, GOOD GAME, RELAX, VORONEZH, WINK подхватываются автоматически)
 # Можно задать своё имя группы через символ | : ссылка | НАЗВАНИЕ ГРУППЫ
 https://raw.githubusercontent.com/Romaxa55/world_ip_tv/refs/heads/master/output/ru.m3u | Romaxa55
+https://ttk.mx/iptv.m3u | Таврида-Телеком
+https://tavrida-telecom.ru/iptv.m3u | Таврида-Телеком (зеркало)
