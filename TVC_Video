@@ -1,11 +1,15 @@
 #EXTM3U
 
+#EXTINF:-1 group-title="Личные маги советских вождей",Личные маги советских вождей
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/hd1440/137/630.mp4?id=137630
+
 #EXTINF:0 tvg-id="" tvg-name="" tvg-logo="" group-title="ДЕВЯНОСТЫЕ" tvg-shift="",БОМБА ДЛЯ "АФГАНЦЕВ"
 https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/314/705.mp4
 #EXTINF:0 tvg-id="" tvg-name="" tvg-logo="" group-title="ДЕВЯНОСТЫЕ" tvg-shift="",НОВОГОДНИЙ ЧЁС
 https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/hd1440/245/376.mp4
 #EXTINF:0 tvg-id="" tvg-name="" tvg-logo="" group-title="ДЕВЯНОСТЫЕ" tvg-shift="",СОБАЧЬЯ ЖИЗНЬ
 https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/315/137.mp4
+
 #EXTINF:0 tvg-id="" tvg-name="" tvg-logo="" group-title="НАСТЕНЬКА" tvg-shift="",БЛАГИЕ НАМЕРЕНИЯ. 1-Я СЕРИЯ
 https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/314/851.mp4
 #EXTINF:0 tvg-id="" tvg-name="" tvg-logo="" group-title="НАСТЕНЬКА" tvg-shift="",БЛАГИЕ НАМЕРЕНИЯ. 2-Я СЕРИЯ
@@ -18,3 +22,49 @@ https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/314/872.mp4
 https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/314/931.mp4
 #EXTINF:0 tvg-id="" tvg-name="" tvg-logo="" group-title="НАСТЕНЬКА" tvg-shift="",ОТЦЫ И ДЕТИ. 2-Я СЕРИЯ
 https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/314/932.mp4
+
+#EXTINF:-1 group-title="Охота на маньяка",Дело о белых жигулях
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/315/332.mp4?id=315332
+#EXTINF:-1 group-title="Охота на маньяка",Дело о подаренной книге
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/314/809.mp4?id=314809
+#EXTINF:-1 group-title="Охота на маньяка",Дело о проклятых мостах
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/275/540.mp4?id=275540
+#EXTINF:-1 group-title="Охота на маньяка",Дело о кровавых отпечатках
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/264/744.mp4?id=264744
+#EXTINF:-1 group-title="Охота на маньяка",Дело ночного гостя
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/271/747.mp4?id=271747
+#EXTINF:-1 group-title="Охота на маньяка",Дело столичного душителя
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/299/655.mp4?id=299655
+#EXTINF:-1 group-title="Охота на маньяка",Дело незнакомца в лифте
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/298/824.mp4?id=298824
+#EXTINF:-1 group-title="Охота на маньяка",Дело липецкого браконьера
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/263/376.mp4?id=263376
+#EXTINF:-1 group-title="Охота на маньяка",Дело калужского насильника
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/271/214.mp4?id=271214
+#EXTINF:-1 group-title="Охота на маньяка",Дело о сломанном ноже
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/308/617.mp4?id=308617
+#EXTINF:-1 group-title="Охота на маньяка",Дело о неслучайных совпадениях
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/308/183.mp4?id=308183
+#EXTINF:-1 group-title="Охота на маньяка",Дело безумного "шамана
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/264/298.mp4?id=264298
+#EXTINF:-1 group-title="Охота на маньяка",Дело кота в цилиндре
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/280/044.mp4?id=280044
+#EXTINF:-1 group-title="Охота на маньяка",Дело о двойных дверях
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/291/238.mp4?id=291238
+#EXTINF:-1 group-title="Охота на маньяка",Дело о стаффордширском терьере
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/275/072.mp4?id=275072
+#EXTINF:-1 group-title="Охота на маньяка",Дело о казанском декораторе
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/291/693.mp4?id=291693
+#EXTINF:-1 group-title="Охота на маньяка",Дело ивановского изверга
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/hd1440/244/131.mp4?id=244131
+#EXTINF:-1 group-title="Охота на маньяка",Дело мнимого слепого
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/hd1440/247/238.mp4?id=247238
+#EXTINF:-1 group-title="Охота на маньяка",Дело Лесного Зверя
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/240/923.mp4?id=240923
+#EXTINF:-1 group-title="Охота на маньяка",Дело о высоких каблуках
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/292/193.mp4?id=292193
+#EXTINF:-1 group-title="Охота на маньяка",Дело ночного таксиста
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/263/833.mp4?id=263833
+#EXTINF:-1 group-title="Охота на маньяка",Дело о лисьей шубе
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/270/819.mp4?id=270819
+
