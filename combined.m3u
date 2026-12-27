@@ -1242,6 +1242,12 @@ http://tv.ttk.mx:9141
 http://tv.ttk.mx:9095
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" tvg-shift="" group-title="TTK TV",Ю
 http://tv.ttk.mx:9072
+#EXTINF:0 tvg-id="" tvg-name="" tvg-logo="" tvg-shift="" group-title="TVC_VIDEO",БОМБА ДЛЯ "АФГАНЦЕВ"
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/314/705.mp4
+#EXTINF:0 tvg-id="" tvg-name="" tvg-logo="" tvg-shift="" group-title="TVC_VIDEO",НОВОГОДНИЙ ЧЁС
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/hd1440/245/376.mp4
+#EXTINF:0 tvg-id="" tvg-name="" tvg-logo="" tvg-shift="" group-title="TVC_VIDEO",СОБАЧЬЯ ЖИЗНЬ
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/full-hd/315/137.mp4
 #EXTINF:-1 tvg-id="12-omsk" tvg-name="12 КАНАЛ" tvg-logo="" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="WINK",12 КАНАЛ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_12CHANNEL/variant.m3u8
